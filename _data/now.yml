@@ -1,12 +1,12 @@
 # The "Now" card on the homepage. Edit freely; bump `updated` when you do.
-updated: 2026-11-26
+updated: 2026-12-11
 groups:
   - label: Tinkering
     items:
       - Shoring up personal network and software security
   - label: Reading
     items:
-      - Enshittification by Cory Doctorow
+      - A Christmas Carol by Charles Dickens
       - "Political Philosophy: A Beginners' Guide for Students and Politicians by Adam Swift"
   - label: Planning
     items:
