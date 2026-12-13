@@ -1,0 +1,6 @@
+{%- comment -%}
+Prints a custom emoji inline, sized to the text, like a Slack emoji.
+The image is assets/img/emoji/<name>.png.
+Params: name
+{%- endcomment -%}
+<img class="emoji" src="{{ '/assets/img/emoji/' | append: include.name | append: '.png' | relative_url }}" alt=":{{ include.name }}:" title=":{{ include.name }}:">

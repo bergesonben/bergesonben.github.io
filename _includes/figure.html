@@ -1,0 +1,6 @@
+{%- comment -%}
+Prints a photo with a small caption beside it; the caption drops below on narrow screens.
+Output stays on one line so it can sit inside a list item.
+Params: src, alt, caption
+{%- endcomment -%}
+<figure class="figure-side"><img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}"><figcaption>{{ include.caption }}</figcaption></figure>
