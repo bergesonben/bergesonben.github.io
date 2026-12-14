@@ -159,7 +159,7 @@ p { margin: 0; }
 .card-body { padding: 22px 24px 24px; display: flex; flex-direction: column; gap: 10px; flex-grow: 1; }
 .card-label { font-size: 12px; letter-spacing: 0.08em; font-weight: 600; color: var(--muted); }
 .card-label.food { color: var(--food); }
-.card h3 { font-size: 24px; line-height: 1.15; letter-spacing: -0.02em; }
+.card h3 { font-size: 24px; line-height: 1.15; letter-spacing: -0.02em; overflow-wrap: break-word; hyphens: auto; }
 .card h3 a { text-decoration: none; }
 .card h3 a:hover { text-decoration: underline; }
 .card p { color: var(--text-2); font-size: 16px; }
