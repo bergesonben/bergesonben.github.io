@@ -6,6 +6,7 @@
     <{{ tag }}>{{ include.title }}</{{ tag }}>
   </div>
   {%- if include.url %}
-  <a class="more mono" href="{{ include.url | relative_url }}">{{ include.link_text | default: "all →" }}</a>
+  {%- include l-url.html url=include.url %}
+  <a class="more mono" href="{{ l_href | relative_url }}">{{ include.link_text | default: "all →" }}</a>
   {%- endif %}
 </div>

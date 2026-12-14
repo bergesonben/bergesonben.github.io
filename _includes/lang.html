@@ -1,0 +1,17 @@
+{%- comment -%}
+Sets the page's language variables. Every layout, and any page whose content uses them, includes it first.
+  lang       the page's language (`lang:` in front matter; _config.yml sets it by folder)
+  ui         that language's interface text, from _data/i18n.yml
+  sections, projects, garage  _data/<lang>/<file>.yml if it exists, else the English file
+  now        the Chinese Now card only while it's as new as the English one
+  en_posts   the English posts. Lists are built from these; cards swap in a translation (localize-post.html).
+{%- endcomment -%}
+{%- assign lang = page.lang | default: site.lang -%}
+{%- assign ui = site.data.i18n[lang] | default: site.data.i18n.en -%}
+{%- assign l_data = site.data[lang] -%}
+{%- assign sections = l_data.sections | default: site.data.sections -%}
+{%- assign projects = l_data.projects | default: site.data.projects -%}
+{%- assign garage = l_data.garage | default: site.data.garage -%}
+{%- assign now = site.data.now -%}
+{%- if l_data.now and l_data.now.updated >= site.data.now.updated %}{% assign now = l_data.now %}{% endif -%}
+{%- assign en_posts = site.posts | where: "lang", "en" -%}

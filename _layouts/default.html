@@ -1,5 +1,7 @@
+{%- include lang.html -%}
+{%- include translations.html -%}
 <!doctype html>
-<html lang="{{ site.lang | default: 'en' }}">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,9 +14,12 @@
   <link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
   {% feed_meta %}
   {% seo %}
+  {%- if translations.size > 1 %}{% for tr in translations %}{% assign trp = tr | split: "|" %}
+  <link rel="alternate" hreflang="{{ trp[0] }}" href="{{ trp[1] | absolute_url }}">
+  {%- endfor %}{% endif %}
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">{{ ui.skip }}</a>
   <div class="wrap">
     {% include header.html %}
     <main id="main">

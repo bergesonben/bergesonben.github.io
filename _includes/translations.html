@@ -1,0 +1,15 @@
+{%- comment -%}
+Sets `translations`: "lang|url" for every language this page exists in, the page's own first.
+A translation lives at the same URL under its language's prefix (/zh/2026/12/foo/ for /2026/12/foo/).
+{%- endcomment -%}
+{%- assign base_url = page.url | remove_first: ui.prefix -%}
+{%- assign own = lang | append: "|" | append: page.url -%}
+{%- assign translations = own | split: "," -%}
+{%- for l in site.data.i18n -%}
+{%- if l[0] != lang -%}
+{%- assign l_url = base_url | prepend: l[1].prefix -%}
+{%- assign l_hit = site.pages | where: "url", l_url | first -%}
+{%- unless l_hit %}{% assign l_hit = site.posts | where: "url", l_url | first %}{% endunless -%}
+{%- if l_hit %}{% assign l_entry = l[0] | append: "|" | append: l_url %}{% assign translations = translations | push: l_entry %}{% endif -%}
+{%- endif -%}
+{%- endfor -%}

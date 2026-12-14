@@ -30,9 +30,23 @@ plugins:
 defaults:
   - scope:
       path: ""
+    values:
+      lang: en
+  - scope:
+      path: ""
       type: posts
     values:
       layout: post
+  # Chinese pages and posts live under zh/, at the English URL with /zh in front.
+  - scope:
+      path: zh
+    values:
+      lang: zh-TW
+  - scope:
+      path: zh
+      type: posts
+    values:
+      permalink: /zh/:year/:month/:title/
 
 exclude:
   - README.md

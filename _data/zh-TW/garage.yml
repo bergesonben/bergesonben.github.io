@@ -1,0 +1,13 @@
+# Chinese garage tile. Same fields as _data/garage.yml.
+- year: 2022
+  name: BMW M850i
+  role: 長途 GT，想當 Bentley Continental GT 的那種
+  tag: m850i
+- year: 2009
+  name: Toyota FJ Cruiser，巫毒藍
+  role: 冬天、泥巴路、跑 Home Depot
+  tag: fj-cruiser
+- year: 1985
+  name: Mercedes-Benz 300CD
+  role: 永遠做不完的專案
+  tag: 300cd

@@ -1,14 +1,16 @@
 ---
 layout: default
 ---
-{%- assign tinkering = site.posts | where: "section", "tinkering" -%}
-{%- assign kitchen = site.posts | where: "section", "kitchen" -%}
-{%- assign eating = site.posts | where: "section", "eating-out" -%}
-{%- assign reading = site.posts | where: "section", "reading" -%}
-{%- assign s_tinker = site.data.sections | where: "id", "tinkering" | first -%}
-{%- assign s_kitchen = site.data.sections | where: "id", "kitchen" | first -%}
-{%- assign s_eating = site.data.sections | where: "id", "eating-out" | first -%}
-{%- assign s_reading = site.data.sections | where: "id", "reading" | first -%}
+{%- include lang.html -%}
+{%- assign tinkering = en_posts | where: "section", "tinkering" -%}
+{%- assign kitchen = en_posts | where: "section", "kitchen" -%}
+{%- assign eating = en_posts | where: "section", "eating-out" -%}
+{%- assign reading = en_posts | where: "section", "reading" -%}
+{%- assign s_tinker = sections | where: "id", "tinkering" | first -%}
+{%- assign s_kitchen = sections | where: "id", "kitchen" | first -%}
+{%- assign s_eating = sections | where: "id", "eating-out" | first -%}
+{%- assign s_reading = sections | where: "id", "reading" | first -%}
+{%- assign l_posts = site.posts | where: "lang", lang -%}
 
 <section class="hero">
   <div class="hero-text">
@@ -16,13 +18,13 @@ layout: default
     <h1>{{ page.headline }}</h1>
     <p class="hero-intro">{{ page.intro }}</p>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="#tinkering">See what I'm tinkering on</a>
-      <a class="btn btn-ghost" href="#kitchen">need ... food</a>
+      <a class="btn btn-primary" href="#tinkering">{{ ui.hero_tinkering }}</a>
+      <a class="btn btn-ghost" href="#kitchen">{{ ui.hero_food }}</a>
     </div>
   </div>
-  <aside class="tile now" aria-label="What I'm up to now">
-    <div class="now-head mono"><span class="dot" aria-hidden="true"></span>NOW · {{ site.data.now.updated | date: "%b %Y" | upcase }}</div>
-    {%- for g in site.data.now.groups %}
+  <aside class="tile now" aria-label="{{ ui.now_aria }}">
+    <div class="now-head mono"><span class="dot" aria-hidden="true"></span>{{ ui.now }} · {{ now.updated | date: ui.month | upcase }}</div>
+    {%- for g in now.groups %}
     <div class="now-group">
       <div class="now-label mono">{{ g.label | upcase }}</div>
       {%- for item in g.items %}
@@ -30,21 +32,25 @@ layout: default
       {%- endfor %}
     </div>
     {%- endfor %}
-    <div class="now-updated mono">updated {{ site.data.now.updated | date: "%b %-d, %Y" }}</div>
+    <div class="now-updated mono">{{ ui.updated }} {{ now.updated | date: ui.date }}</div>
   </aside>
 </section>
 
-{%- if site.posts.size > 0 %}
+{%- if en_posts.size > 0 %}
 <section class="section" aria-labelledby="latest-heading">
   <div class="section-head">
-    <div class="section-title"><h2 id="latest-heading" class="h-small">Latest</h2></div>
+    <div class="section-title"><h2 id="latest-heading" class="h-small">{{ ui.latest }}</h2></div>
     <div class="more-links">
-      <a class="more mono" href="{{ '/archive/' | relative_url }}">all posts →</a>
-      <a class="more mono" href="{{ '/feed.xml' | relative_url }}">rss →</a>
+      {%- include l-url.html url="/archive/" %}
+      <a class="more mono" href="{{ l_href | relative_url }}">{{ ui.all_posts_link }}</a>
+      <a class="more mono" href="{{ '/feed.xml' | relative_url }}">{{ ui.rss_link }}</a>
     </div>
   </div>
+  {%- if lang != "en" and l_posts.size == 0 %}
+  <p class="lede">{{ ui.posts_in_english }}</p>
+  {%- endif %}
   <div class="grid-cards grid-latest">
-    {%- for post in site.posts limit: 4 %}
+    {%- for post in en_posts limit: 4 %}
     {% include card.html post=post show_section=true %}
     {%- endfor %}
   </div>
@@ -52,12 +58,12 @@ layout: default
 {%- endif %}
 
 <section id="tinkering" class="section">
-  {% include section-head.html number=s_tinker.number title=s_tinker.title url=s_tinker.url link_text="everything →" %}
+  {% include section-head.html number=s_tinker.number title=s_tinker.title url=s_tinker.url link_text=ui.everything_link %}
   <div class="row">
-    {%- assign featured = site.data.projects | where_exp: "p", "p.featured == true" | first -%}
+    {%- assign featured = projects | where_exp: "p", "p.featured == true" | first -%}
     {%- if featured %}{% include project-tile.html project=featured %}{% endif %}
     <div class="stack">
-      {%- for p in site.data.projects %}{% unless p.featured %}
+      {%- for p in projects %}{% unless p.featured %}
       {% include project-tile.html project=p %}
       {%- endunless %}{% endfor %}
     </div>
@@ -71,7 +77,7 @@ layout: default
   {%- endif %}
   {%- if page.next_bit %}
   <div class="next-bit">
-    <div><strong>Next bit:</strong> {{ page.next_bit }}</div>
+    <div><strong>{{ ui.next_bit }}</strong> {{ page.next_bit }}</div>
     <span class="meta mono">jekyll · github pages</span>
   </div>
   {%- endif %}
@@ -86,14 +92,15 @@ layout: default
     {%- for post in kitchen limit: 3 %}
     {% include recipe-row.html post=post index=forloop.index %}
     {%- else %}
-    <p class="empty">The recipe box is being filled. Check back soon.</p>
+    <p class="empty">{{ ui.recipe_box_empty }}</p>
     {%- endfor %}
-    <a class="more mono" href="{{ s_kitchen.url | relative_url }}">the whole recipe box →</a>
+    {%- include l-url.html url=s_kitchen.url %}
+    <a class="more mono" href="{{ l_href | relative_url }}">{{ ui.recipe_box_link }}</a>
   </div>
 </section>
 
 <section id="eating-out" class="section">
-  {% include section-head.html number=s_eating.number title=s_eating.title url=s_eating.url link_text="every place →" %}
+  {% include section-head.html number=s_eating.number title=s_eating.title url=s_eating.url link_text=ui.every_place_link %}
   <p class="lede">{{ s_eating.blurb }}</p>
   {%- if eating.size > 0 %}
   <div class="grid-cards">
@@ -102,46 +109,49 @@ layout: default
     {%- endfor %}
   </div>
   {%- else %}
-  <p class="empty">First write-ups coming soon.</p>
+  <p class="empty">{{ ui.eating_empty }}</p>
   {%- endif %}
 </section>
 
 <section class="section row">
   <div id="garage" class="tile tile-raised garage">
-    {% include section-head.html number="04" title="The garage" %}
-    <p>An ever-changing rotation, frequently wrenched on by me.</p>
+    {% include section-head.html number="04" title=ui.garage_title %}
+    <p>{{ ui.garage_blurb }}</p>
     <ul class="car-list">
-      {%- for car in site.data.garage %}
+      {%- for car in garage %}
       <li>
         <span class="car-year mono">{{ car.year }}</span>
-        <a class="car-name" href="{{ s_tinker.url | relative_url }}?tags={{ car.tag | url_encode }}">{{ car.name }}</a>
+        {%- include l-url.html url=s_tinker.url %}
+        <a class="car-name" href="{{ l_href | relative_url }}?tags={{ car.tag | url_encode }}">{{ car.name }}</a>
         <span class="car-role">{{ car.role }}</span>
       </li>
       {%- endfor %}
     </ul>
   </div>
   <div id="reading" class="tile bookshelf">
-    {% include section-head.html number=s_reading.number title="On the bookshelf" %}
-    <p>{{ site.data.bookshelf.blurb }}</p>
+    {% include section-head.html number=s_reading.number title=ui.bookshelf_title %}
+    <p>{{ l_data.bookshelf.blurb | default: site.data.bookshelf.blurb }}</p>
     <div class="tracks">
       <div class="track">
-        <div class="track-label mono">SLOW TRACK</div>
+        <div class="track-label mono">{{ ui.slow_track }}</div>
         {%- for b in site.data.bookshelf.slow_track %}
         <div class="book"><div class="book-title">{{ b.title }}</div><div class="book-by">{{ b.by }}</div></div>
         {%- endfor %}
       </div>
       <div class="track">
-        <div class="track-label mono">MAIN TRACK</div>
+        <div class="track-label mono">{{ ui.main_track }}</div>
         {%- for b in site.data.bookshelf.main_track %}
         <div class="book"><div class="book-title">{{ b.title }}</div><div class="book-by">{{ b.by }}</div></div>
         {%- endfor %}
       </div>
     </div>
-    {%- if site.data.bookshelf.someday %}
-    <div class="someday"><strong>Someday:</strong> {{ site.data.bookshelf.someday }}</div>
+    {%- assign someday = l_data.bookshelf.someday | default: site.data.bookshelf.someday %}
+    {%- if someday %}
+    <div class="someday"><strong>{{ ui.someday }}</strong> {{ someday }}</div>
     {%- endif %}
     {%- if reading.size > 0 %}
-    <a class="tile-link" href="{{ s_reading.url | relative_url }}">Reading notes →</a>
+    {%- include l-url.html url=s_reading.url %}
+    <a class="tile-link" href="{{ l_href | relative_url }}">{{ ui.reading_notes_link }}</a>
     {%- endif %}
   </div>
 </section>

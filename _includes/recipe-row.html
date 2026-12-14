@@ -1,10 +1,10 @@
-{%- assign post = include.post -%}
-<a class="recipe-row" href="{{ post.url | relative_url }}" {% include data-attrs.html post=post %}>
+{%- include localize-post.html post=include.post -%}
+<a class="recipe-row" href="{{ post.url | relative_url }}"{% if post.lang != lang %} lang="{{ post.lang }}"{% endif %} {% include data-attrs.html post=post %}>
   <span class="recipe-num mono">{{ include.index | prepend: "0" | slice: -2, 2 }}</span>
   <span class="recipe-name">{{ post.title }}</span>
   {%- assign meta = "" | split: "" -%}
   {%- if post.cuisine %}{% assign meta = meta | push: post.cuisine %}{% endif -%}
-  {%- if post.time_minutes %}{% assign total = post.time_minutes | append: " min" %}{% assign meta = meta | push: total %}{% endif -%}
-  {%- if post.bake_time %}{% assign bake = post.bake_time | append: " min bake" %}{% assign meta = meta | push: bake %}{% endif %}
+  {%- if post.time_minutes %}{% assign total = post.time_minutes | append: ui.minutes %}{% assign meta = meta | push: total %}{% endif -%}
+  {%- if post.bake_time %}{% assign bake = post.bake_time | append: ui.bake %}{% assign meta = meta | push: bake %}{% endif %}
   <span class="recipe-meta mono">{{ meta | join: " · " }}</span>
 </a>

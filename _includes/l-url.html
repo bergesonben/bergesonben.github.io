@@ -1,0 +1,7 @@
+{%- comment -%} Sets `l_href`: include.url in the page's language if that page exists, else include.url. {%- endcomment -%}
+{%- assign l_href = include.url -%}
+{%- if ui.prefix != "" -%}
+{%- assign l_try = include.url | prepend: ui.prefix -%}
+{%- assign l_hit = site.pages | where: "url", l_try | first -%}
+{%- if l_hit %}{% assign l_href = l_try %}{% endif -%}
+{%- endif -%}

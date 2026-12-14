@@ -21,7 +21,7 @@ Params: section, posts
     {%- for v in raw %}{% if v != "" %}
     {%- assign v_label = v -%}
     {%- if f.key == "verdict" %}{% capture v_label %}{% include stars.html value=v %}{% endcapture %}{% endif %}
-    {%- if f.key == "section" %}{% assign v_sec = site.data.sections | where: "id", v | first %}{% if v_sec %}{% assign v_label = v_sec.nav %}{% endif %}{% endif %}
+    {%- if f.key == "section" %}{% assign v_sec = sections | where: "id", v | first %}{% if v_sec %}{% assign v_label = v_sec.nav %}{% endif %}{% endif %}
     <button type="button" class="chip mono" data-value="{{ v | escape }}" aria-pressed="false">{{ v_label }}</button>
     {%- endif %}{% endfor %}
   </div>

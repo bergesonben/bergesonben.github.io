@@ -1,0 +1,61 @@
+# Chinese text for _data/sections.yml. Keep ids, urls, cards and filter keys in step with it.
+- id: tinkering
+  number: "01"
+  nav: 動手做
+  title: 我在弄的東西
+  url: /tinkering/
+  blurb: 軟體、車子、（很遺憾地）我家，還有各種我覺得有趣、或是捨不得花錢請人做的雜事。
+  card: post
+  filters:
+    - key: tags
+      label: 主題
+
+- id: kitchen
+  number: "02"
+  nav: 廚房
+  title: 廚房
+  url: /kitchen/
+  blurb: 我真的會煮的食譜，照我喜歡的方式寫。
+  card: recipe
+  filters:
+    - key: cuisine
+      label: 料理
+
+- id: eating-out
+  number: "03"
+  nav: 外食
+  title: 外食
+  url: /eating-out/
+  blurb: 值得花錢填飽肚子的地方，大多在猶他州。
+  card: restaurant
+  filters:
+    - key: place
+      label: 地點
+    - key: cuisine
+      label: 料理
+    - key: price
+      label: 價位
+    - key: verdict
+      label: 評分
+
+- id: reading
+  number: "05"
+  nav: 閱讀
+  title: 讀書筆記
+  url: /reading/
+  blurb: 書和 podcast 的筆記，通常兩本同時讀。
+  card: book
+  filters:
+    - key: tags
+      label: 主題
+
+- id: thinking
+  number: "06"
+  nav: 思考
+  title: 我在想的事
+  url: /thinking/
+  blurb: 一些看法，還有我做事的方式。
+  card: post
+  filters:
+    - key: tags
+      label: 主題

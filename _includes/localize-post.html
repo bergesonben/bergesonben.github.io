@@ -1,0 +1,7 @@
+{%- comment -%} Sets `post` to include.post's translation in the page's language, or include.post if it has none. {%- endcomment -%}
+{%- assign post = include.post -%}
+{%- if post.lang != lang -%}
+{%- assign l_url = post.url | prepend: ui.prefix -%}
+{%- assign l_post = site.posts | where: "url", l_url | first -%}
+{%- if l_post %}{% assign post = l_post %}{% endif -%}
+{%- endif -%}

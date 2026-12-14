@@ -45,6 +45,17 @@ Most homepage content is in `_data/`, not HTML:
 
 The hero copy is in the front matter of `index.html`. Colors and fonts are CSS variables at the top of `assets/css/site.css`.
 
+## Chinese version
+
+The site has a Traditional Chinese (`zh-TW`) side under `/zh/`. Only the homepage is translated so far.
+
+- `_config.yml` gives everything `lang: en`, and everything under `zh/` `lang: zh-TW`. A page's translation lives at the same URL with `/zh` in front: `zh/index.html` is `/zh/`, and a post in `zh/_posts/` with the same filename as the English one gets `/zh/<year>/<month>/<slug>/`.
+- When a translation exists, the header shows a 中文 / English link and the `<head>` gets `hreflang` links. Nav links go to the Chinese page when there is one, else to the English one.
+- Lists (homepage, section pages, archive) are built from the English posts. A card shows the Chinese post instead when one exists, and marks untranslated posts `lang="en"`.
+- Interface text is in `_data/i18n.yml`, one block per language. A string added to a template goes in both blocks.
+- `_data/zh-TW/` holds Chinese copies of `sections.yml`, `projects.yml` and `garage.yml`. When you change the English file, change the Chinese one too. `now.yml` there is shown only while its `updated` is as new as the English one, so a stale translation falls back to English. `bookshelf.yml` there holds only the blurb and the Someday line; the book lists always come from the English file.
+- Section pages, the archive and the post layout still have English labels (filters, "Place", "Cuisine", ...). Those go in `_data/i18n.yml` when the first Chinese post or section page is added.
+
 ## Running it locally
 
 Needs Ruby and Bundler. If `bundle` isn't found, install it with `gem install --user-install bundler` and add its bin directory (`ruby -e 'print Gem.user_dir'` + `/bin`) to your `PATH`.

@@ -1,0 +1,83 @@
+# Interface text, by language. The keys are the `lang` values pages use.
+#   name    the language's name in itself, shown in the language switcher.
+#   prefix  URL prefix for that language's pages ("" for English).
+#   date, month  strftime formats.
+en:
+  name: English
+  prefix: ""
+  date: "%b %-d, %Y"
+  month: "%b %Y"
+  skip: Skip to content
+  all_posts: all posts
+  about: about
+  footer: Made by me, Benjamin. Hosted on GitHub Pages.
+  hero_tinkering: See what I'm tinkering on
+  hero_food: need ... food
+  now_aria: What I'm up to now
+  now: NOW
+  updated: updated
+  latest: Latest
+  posts_in_english: ""
+  all_posts_link: all posts →
+  rss_link: rss →
+  everything_link: everything →
+  next_bit: "Next bit:"
+  recipe_box_link: the whole recipe box →
+  recipe_box_empty: The recipe box is being filled. Check back soon.
+  every_place_link: every place →
+  eating_empty: First write-ups coming soon.
+  garage_title: The garage
+  garage_blurb: An ever-changing rotation, frequently wrenched on by me.
+  bookshelf_title: On the bookshelf
+  slow_track: SLOW TRACK
+  main_track: MAIN TRACK
+  someday: "Someday:"
+  reading_notes_link: Reading notes →
+  visit_site: Visit the site →
+  status:
+    live: live
+    tinkering: tinkering
+  minutes: " min"
+  bake: " min bake"
+  event: event
+  events: events
+
+zh-TW:
+  name: 中文
+  prefix: /zh
+  date: "%Y年%-m月%-d日"
+  month: "%Y年%-m月"
+  skip: 跳到主要內容
+  all_posts: 所有文章
+  about: 關於我
+  footer: Benjamin 親手打造，架在 GitHub Pages 上。
+  hero_tinkering: 看看我最近在弄什麼
+  hero_food: 需要……食物
+  now_aria: 我最近在忙什麼
+  now: 近況
+  updated: 更新於
+  latest: 最新文章
+  posts_in_english: 文章目前只有英文版。
+  all_posts_link: 所有文章 →
+  rss_link: rss →
+  everything_link: 全部 →
+  next_bit: 下一步：
+  recipe_box_link: 所有食譜 →
+  recipe_box_empty: 食譜還在整理中，晚點再來看看。
+  every_place_link: 所有餐廳 →
+  eating_empty: 第一批餐廳心得快來了。
+  garage_title: 車庫
+  garage_blurb: 陣容一直在換，大多被我自己拿扳手敲敲打打過。
+  bookshelf_title: 書架上
+  slow_track: 慢慢讀
+  main_track: 主要在讀
+  someday: 有一天：
+  reading_notes_link: 讀書筆記 →
+  visit_site: 去看看 →
+  status:
+    live: 上線中
+    tinkering: 施工中
+  minutes: " 分鐘"
+  bake: " 分鐘烘烤"
+  event: 場活動
+  events: 場活動

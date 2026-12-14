@@ -1,0 +1,21 @@
+# Chinese project tiles. Same fields as _data/projects.yml.
+- name: shitboxsupreme.com
+  url: https://shitboxsupreme.com
+  status: live
+  featured: true
+  meta: web app · 接下來做 MCP server
+  description: >-
+    我所有車子的大本營：里程、保養紀錄、零件、花費，還有 KBB 車商收購價和私人售價的歷史走勢。
+
+- name: EveryPark SLC
+  url: https://everyparkslc.com
+  status: live
+  meta: 靜態網站
+  description: >-
+    鹽湖郡全部 489 座公園的互動地圖，用 GitHub Pages 架成靜態網站。資料最初來自 <a href="https://saltlake.citycast.fm">City Cast Salt Lake</a>。
+
+- name: 1985 Mercedes-Benz 300CD
+  status: tinkering
+  meta: 柴油
+  description: >-
+    耐操到不行，卻又永遠有東西要修。積欠的保養清單一大串，得慢慢補。目前擋風玻璃會漏水進車內 😬

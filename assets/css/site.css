@@ -320,3 +320,11 @@ a.tag:hover { color: var(--text); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Chinese pages. The display fonts have no CJK glyphs, and CJK reads cramped with negative tracking. */
+:lang(zh) {
+  --font: "Bricolage Grotesque", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", monospace;
+}
+h1:lang(zh), h2:lang(zh), h3:lang(zh), .recipe-name:lang(zh) { letter-spacing: 0; }
+.hero h1:lang(zh) { line-height: 1.15; word-break: keep-all; }

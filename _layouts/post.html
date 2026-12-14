@@ -1,9 +1,10 @@
 ---
 layout: default
 ---
+{%- include lang.html -%}
 {%- comment -%} Fails the build: every published post needs a description. {%- endcomment -%}
 {%- unless page.description or page.draft -%}{% include ERROR-no-description-in-{{ page.slug }} %}{%- endunless -%}
-{%- assign sec = site.data.sections | where: "id", page.section | first -%}
+{%- assign sec = sections | where: "id", page.section | first -%}
 <article class="post">
   <header class="post-header">
     {%- if sec %}
@@ -13,14 +14,14 @@ layout: default
     {%- if page.section == "eating-out" %}
     {%- assign venue = page -%}
     {%- if page.restaurant %}
-    {%- assign venue = site.posts | where: "slug", page.restaurant | first -%}
+    {%- assign venue = en_posts | where: "slug", page.restaurant | first -%}
     {%- comment -%} Fails the build: `restaurant:` names no post. {%- endcomment -%}
     {%- unless venue %}{% include ERROR-no-restaurant-{{ page.restaurant }} %}{% endunless -%}
     {%- endif %}
     {%- assign place = page.place | default: venue.place -%}
     {%- assign cuisine = page.cuisine | default: venue.cuisine -%}
     {%- assign price = page.price | default: venue.price -%}
-    {%- assign events = site.posts | where: "restaurant", page.slug -%}
+    {%- assign events = en_posts | where: "restaurant", page.slug -%}
     {%- endif %}
     <div class="post-meta mono">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>

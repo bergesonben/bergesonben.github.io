@@ -1,5 +1,5 @@
 {%- comment -%} Picks the right card for a post's section. Params: post, index, show_section {%- endcomment -%}
-{%- assign c_sec = site.data.sections | where: "id", include.post.section | first -%}
+{%- assign c_sec = sections | where: "id", include.post.section | first -%}
 {%- if c_sec.card == "restaurant" -%}
 {% include restaurant-card.html post=include.post %}
 {%- elsif c_sec.card == "book" and include.post.image -%}

@@ -1,8 +1,8 @@
-{%- assign post = include.post -%}
-{%- assign sec = site.data.sections | where: "id", post.section | first -%}
-<article class="tile card book-card" {% include data-attrs.html post=post %}>
+{%- include localize-post.html post=include.post -%}
+{%- assign sec = sections | where: "id", post.section | first -%}
+<article class="tile card book-card"{% if post.lang != lang %} lang="{{ post.lang }}"{% endif %} {% include data-attrs.html post=post %}>
   <div class="card-body">
-    <div class="card-label mono">{% if include.show_section and sec %}{{ sec.nav | upcase }} · {% endif %}{{ post.date | date: "%b %-d, %Y" | upcase }}</div>
+    <div class="card-label mono">{% if include.show_section and sec %}{{ sec.nav | upcase }} · {% endif %}{{ post.date | date: ui.date | upcase }}</div>
     <div class="book-card-head">
       <img class="book-card-cover" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: '' | escape }}" loading="lazy">
       <div class="book-card-meta">
