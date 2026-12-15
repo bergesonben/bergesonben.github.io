@@ -60,7 +60,10 @@
         btn.setAttribute("aria-pressed", String(btn.getAttribute("data-value") === state[key]));
       });
       var select = group.querySelector("select");
-      if (select) select.value = state[key];
+      if (select) {
+        select.value = state[key];
+        if (select.selectedIndex === -1) { select.value = ""; state[key] = ""; }
+      }
     });
     // Hide wrappers (e.g. archive years) left with no visible items.
     blocks.forEach(function (block) {

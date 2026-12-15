@@ -35,15 +35,15 @@ Params: section, posts
       {%- for p in include.posts %}{% assign pl = p[f.key] | join: "|" | split: "|" %}{% if pl.first == r %}{% for s in pl offset: 1 %}{% assign subs = subs | push: s %}{% endfor %}{% endif %}{% endfor -%}
       {%- assign subs = subs | uniq | sort_natural %}
       <optgroup label="{{ r | escape }}">
-        <option value="{{ r | escape }}">All of {{ r }}</option>
+        <option value="{{ r | escape }}">All of {{ r | escape }}</option>
         {%- for s in subs %}
-        <option value="{{ s | escape }}">{{ s }}</option>
+        <option value="{{ s | escape }}">{{ s | escape }}</option>
         {%- endfor %}
       </optgroup>
       {%- endfor %}
       {%- else %}
       {%- for v in raw %}{% if v != "" %}
-      <option value="{{ v | escape }}">{{ v }}</option>
+      <option value="{{ v | escape }}">{{ v | escape }}</option>
       {%- endif %}{% endfor %}
       {%- endif %}
     </select>
