@@ -31,8 +31,11 @@
   filters:
     - key: place
       label: Place
+      style: select
+      grouped: true
     - key: cuisine
       label: Cuisine
+      style: select
     - key: price
       label: Price
     - key: verdict

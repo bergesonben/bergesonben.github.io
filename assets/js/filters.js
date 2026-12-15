@@ -22,14 +22,28 @@
         syncUrl();
       });
     });
+    var select = group.querySelector("select");
+    if (select) {
+      Array.prototype.forEach.call(select.options, function (opt) {
+        if (opt.value) opt.textContent += " (" + items.filter(function (el) { return has(el, key, opt.value); }).length + ")";
+      });
+      select.addEventListener("change", function () {
+        state[key] = select.value;
+        apply();
+        syncUrl();
+      });
+    }
   });
+
+  function has(el, key, want) {
+    return (el.getAttribute("data-" + key) || "").split("|").indexOf(want) !== -1;
+  }
 
   function matches(el) {
     return Object.keys(state).every(function (key) {
       var want = state[key];
       if (!want) return true;
-      var have = (el.getAttribute("data-" + key) || "").split("|");
-      return have.indexOf(want) !== -1;
+      return has(el, key, want);
     });
   }
 
@@ -45,6 +59,8 @@
       group.querySelectorAll("button[data-value]").forEach(function (btn) {
         btn.setAttribute("aria-pressed", String(btn.getAttribute("data-value") === state[key]));
       });
+      var select = group.querySelector("select");
+      if (select) select.value = state[key];
     });
     // Hide wrappers (e.g. archive years) left with no visible items.
     blocks.forEach(function (block) {

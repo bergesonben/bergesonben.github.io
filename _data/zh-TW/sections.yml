@@ -31,8 +31,11 @@
   filters:
     - key: place
       label: 地點
+      style: select
+      grouped: true
     - key: cuisine
       label: 料理
+      style: select
     - key: price
       label: 價位
     - key: verdict

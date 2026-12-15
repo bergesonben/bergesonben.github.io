@@ -1,12 +1,15 @@
 {%- comment -%}
-Filter chips for a section page, built from the values its posts actually use.
+Filters for a section page, built from the values its posts actually use: chips, or a
+dropdown for filters with `style: select`. With `grouped: true` the dropdown groups by the
+first value of each post's list (the region) and lists the rest under it.
+filters.js adds counts to dropdown options.
 Hidden until assets/js/filters.js runs, so the page still works without JavaScript.
 Params: section, posts
 {%- endcomment -%}
 {%- if include.section.filters and include.posts.size > 0 %}
 <div class="filters" data-filters hidden>
   {%- for f in include.section.filters %}
-  {%- assign raw = include.posts | map: f.key | join: "|" | split: "|" | uniq | sort -%}
+  {%- assign raw = include.posts | map: f.key | join: "|" | split: "|" | uniq | sort_natural -%}
   {%- if f.key == "verdict" %}{% comment %}Best first; sort would put ⯪ after ☆.{% endcomment %}
   {%- assign ordered = "" | split: "" -%}
   {%- assign scale = "★★★★★,★★★★⯪,★★★★☆,★★★⯪☆,★★★☆☆,★★⯪☆☆,★★☆☆☆,★⯪☆☆☆,★☆☆☆☆,⯪☆☆☆☆" | split: "," -%}
@@ -18,7 +21,34 @@ Params: section, posts
   {%- for s in site.data.prices.ranges %}{% if raw contains s %}{% assign ordered = ordered | push: s %}{% endif %}{% endfor -%}
   {%- assign raw = ordered -%}
   {%- endif %}
-  {%- if raw.size > 0 %}
+  {%- if raw.size > 0 and f.style == "select" %}
+  <div class="filter-group filter-select" data-filter-group="{{ f.key }}">
+    <label class="filter-label mono" for="filter-{{ f.key }}">{{ f.label }}</label>
+    <select id="filter-{{ f.key }}" class="select mono">
+      <option value="">All</option>
+      {%- if f.grouped %}
+      {%- assign regions = "" | split: "" -%}
+      {%- for p in include.posts %}{% assign pl = p[f.key] | join: "|" | split: "|" %}{% if pl.size > 0 %}{% assign regions = regions | push: pl.first %}{% endif %}{% endfor -%}
+      {%- assign regions = regions | uniq | sort_natural -%}
+      {%- for r in regions %}
+      {%- assign subs = "" | split: "" -%}
+      {%- for p in include.posts %}{% assign pl = p[f.key] | join: "|" | split: "|" %}{% if pl.first == r %}{% for s in pl offset: 1 %}{% assign subs = subs | push: s %}{% endfor %}{% endif %}{% endfor -%}
+      {%- assign subs = subs | uniq | sort_natural %}
+      <optgroup label="{{ r | escape }}">
+        <option value="{{ r | escape }}">All of {{ r }}</option>
+        {%- for s in subs %}
+        <option value="{{ s | escape }}">{{ s }}</option>
+        {%- endfor %}
+      </optgroup>
+      {%- endfor %}
+      {%- else %}
+      {%- for v in raw %}{% if v != "" %}
+      <option value="{{ v | escape }}">{{ v }}</option>
+      {%- endif %}{% endfor %}
+      {%- endif %}
+    </select>
+  </div>
+  {%- elsif raw.size > 0 %}
   <div class="filter-group" role="group" aria-label="Filter by {{ f.label | downcase }}" data-filter-group="{{ f.key }}">
     <span class="filter-label mono">{{ f.label }}{% if f.key == "price" %} {% include price-info-button.html %}{% endif %}</span>
     <button type="button" class="chip mono" data-value="" aria-pressed="true">All</button>
