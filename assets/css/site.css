@@ -240,6 +240,34 @@ a.tag:hover { color: var(--text); }
 .chip:hover { border-color: var(--text-2); }
 .chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--bg); }
 
+/* Price info button and its pop-up */
+.info-btn {
+  display: inline-grid; place-items: center; width: 18px; height: 18px; margin-left: 4px; padding: 0;
+  border: 1.5px solid var(--muted); border-radius: 50%; background: transparent; color: var(--muted);
+  font: 600 11px/1 var(--mono); text-transform: none; cursor: pointer; vertical-align: 1px;
+  position: relative;
+}
+.info-btn::after { content: ""; position: absolute; inset: -13px; } /* 44px tap target */
+.info-btn:hover, .info-btn:focus-visible { border-color: var(--text); color: var(--text); }
+.info-pop {
+  position: fixed; inset: auto; margin: 0;
+  width: min(300px, calc(100vw - 24px)); padding: 14px 16px;
+  background: var(--tile-raised); color: var(--text-2); border: 1px solid var(--border-raised);
+  border-radius: 12px; box-shadow: 0 10px 28px rgb(0 0 0 / 0.45); font-size: 14px; line-height: 1.5;
+  opacity: 0; transform: translateY(-4px);
+  transition: opacity 0.12s, transform 0.12s, overlay 0.12s allow-discrete, display 0.12s allow-discrete;
+}
+.info-pop:popover-open { opacity: 1; transform: none; }
+@starting-style { .info-pop:popover-open { opacity: 0; transform: translateY(-4px); } }
+.info-pop::backdrop { background: transparent; }
+.info-pop p { margin: 0 0 6px; }
+.info-pop-title { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.info-pop-actions { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 10px; }
+.info-pop-actions a { font-weight: 600; }
+.info-pop-close { min-height: 36px; padding: 0 14px; border-radius: 999px; border: 1.5px solid var(--dashed); background: transparent; color: var(--text); font-size: 12px; cursor: pointer; }
+.info-pop-close:hover { border-color: var(--text-2); }
+@media (prefers-reduced-motion: reduce) { .info-pop { transition: none; } }
+
 /* Posts and pages */
 .post { max-width: 720px; margin: 0 auto; padding: 32px 0 72px; }
 .post-header { display: flex; flex-direction: column; gap: 14px; margin-bottom: 32px; }
@@ -328,3 +356,4 @@ a.tag:hover { color: var(--text); }
 }
 h1:lang(zh), h2:lang(zh), h3:lang(zh), .recipe-name:lang(zh) { letter-spacing: 0; }
 .hero h1:lang(zh) { line-height: 1.15; word-break: keep-all; }
+.about-prices { max-width: 720px; margin-top: 56px; scroll-margin-top: 24px; }

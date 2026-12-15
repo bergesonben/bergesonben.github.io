@@ -15,7 +15,7 @@
   groups.forEach(function (group) {
     var key = group.getAttribute("data-filter-group");
     state[key] = params.get(key) || "";
-    group.querySelectorAll("button").forEach(function (btn) {
+    group.querySelectorAll("button[data-value]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         state[key] = btn.getAttribute("data-value");
         apply();
@@ -42,7 +42,7 @@
     });
     groups.forEach(function (group) {
       var key = group.getAttribute("data-filter-group");
-      group.querySelectorAll("button").forEach(function (btn) {
+      group.querySelectorAll("button[data-value]").forEach(function (btn) {
         btn.setAttribute("aria-pressed", String(btn.getAttribute("data-value") === state[key]));
       });
     });

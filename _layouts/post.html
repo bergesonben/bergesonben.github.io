@@ -22,7 +22,7 @@ layout: default
     {%- assign cuisine = page.cuisine | default: venue.cuisine -%}
     {%- assign price = page.price | default: venue.price -%}
     {%- comment -%} Fails the build: `price:` isn't one of _data/prices.yml. {%- endcomment -%}
-    {%- if price %}{% unless site.data.prices contains price %}{% include ERROR-price-not-in-data-prices-yml-{{ page.slug }} %}{% endunless %}{% endif -%}
+    {%- if price %}{% unless site.data.prices.ranges contains price %}{% include ERROR-price-not-in-data-prices-yml-{{ page.slug }} %}{% endunless %}{% endif -%}
     {%- assign events = en_posts | where: "restaurant", page.slug -%}
     {%- endif %}
     <div class="post-meta mono">
@@ -33,7 +33,7 @@ layout: default
     <dl class="fact-strip">
       {%- if place %}<div><dt class="mono">Place</dt><dd>{{ place | join: ", " }}</dd></div>{% endif %}
       {%- if cuisine %}<div><dt class="mono">Cuisine</dt><dd>{{ cuisine | join: ", " }}</dd></div>{% endif %}
-      {%- if price %}<div><dt class="mono">Price</dt><dd>{{ price }}</dd></div>{% endif %}
+      {%- if price %}<div><dt class="mono">Price {% include price-info-button.html %}</dt><dd title="{{ ui.price_basis | escape }}">{{ price }}</dd></div>{% endif %}
       {%- if venue.website or venue.google_maps %}<div><dt class="mono">Links</dt><dd>
         {%- if venue.website %}<a href="{{ venue.website }}">Website</a>{% endif %}
         {%- if venue.website and venue.google_maps %} · {% endif %}
@@ -63,6 +63,7 @@ layout: default
       </dd></div>
       {%- endif %}
     </dl>
+    {%- if price %}{% include price-note.html %}{% endif %}
     {%- elsif page.section == "reading" and page.book %}
     <dl class="fact-strip">
       <div><dt class="mono">Book</dt><dd>{{ page.book }}</dd></div>

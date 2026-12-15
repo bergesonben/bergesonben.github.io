@@ -15,12 +15,12 @@ Params: section, posts
   {%- assign raw = ordered -%}
   {%- elsif f.key == "price" %}{% comment %}Cheapest first, in _data/prices.yml order.{% endcomment %}
   {%- assign ordered = "" | split: "" -%}
-  {%- for s in site.data.prices %}{% if raw contains s %}{% assign ordered = ordered | push: s %}{% endif %}{% endfor -%}
+  {%- for s in site.data.prices.ranges %}{% if raw contains s %}{% assign ordered = ordered | push: s %}{% endif %}{% endfor -%}
   {%- assign raw = ordered -%}
   {%- endif %}
   {%- if raw.size > 0 %}
   <div class="filter-group" role="group" aria-label="Filter by {{ f.label | downcase }}" data-filter-group="{{ f.key }}">
-    <span class="filter-label mono">{{ f.label }}</span>
+    <span class="filter-label mono">{{ f.label }}{% if f.key == "price" %} {% include price-info-button.html %}{% endif %}</span>
     <button type="button" class="chip mono" data-value="" aria-pressed="true">All</button>
     {%- for v in raw %}{% if v != "" %}
     {%- assign v_label = v -%}
@@ -32,4 +32,5 @@ Params: section, posts
   {%- endif %}
   {%- endfor %}
 </div>
+{%- if include.section.id == "eating-out" %}{% include price-note.html %}{% endif %}
 {%- endif %}

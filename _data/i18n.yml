@@ -38,6 +38,7 @@ en:
     live: live
     tinkering: tinkering
   minutes: " min"
+  price_basis: "Per person: food and drinks, no alcohol, after tax, before tip."
   bake: " min bake"
   event: event
   events: events
@@ -78,6 +79,7 @@ zh-TW:
     live: 上線中
     tinkering: 施工中
   minutes: " 分鐘"
+  price_basis: "每人價格：含餐點與飲料，不含酒類，含稅，不含小費。"
   bake: " 分鐘烘烤"
   event: 場活動
   events: 場活動
