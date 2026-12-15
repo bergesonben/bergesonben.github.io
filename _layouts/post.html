@@ -21,6 +21,8 @@ layout: default
     {%- assign place = page.place | default: venue.place -%}
     {%- assign cuisine = page.cuisine | default: venue.cuisine -%}
     {%- assign price = page.price | default: venue.price -%}
+    {%- comment -%} Fails the build: `price:` isn't one of _data/prices.yml. {%- endcomment -%}
+    {%- if price %}{% unless site.data.prices contains price %}{% include ERROR-price-not-in-data-prices-yml-{{ page.slug }} %}{% endunless %}{% endif -%}
     {%- assign events = en_posts | where: "restaurant", page.slug -%}
     {%- endif %}
     <div class="post-meta mono">

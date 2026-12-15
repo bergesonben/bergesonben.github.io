@@ -1,0 +1,9 @@
+# Allowed eating-out `price` values, cheapest first. Per person: food and drinks,
+# alcohol excluded, after tax, before tip. A range includes its low end only
+# ($20 exactly is $20-$30). Filter chips use this order; any other value fails the build.
+- Under $10
+- $10-$20
+- $20-$30
+- $30-$50
+- $50-$100
+- $100+

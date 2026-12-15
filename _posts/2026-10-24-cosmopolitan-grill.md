@@ -5,7 +5,7 @@ date: 2026-10-24
 description: European-leaning international restaurant in St. George from chef Imi Kun
 place: [Utah, St. George]
 cuisine: European
-price: $31-$50
+price: $30-$50
 verdict: ★★★★☆
 website: https://thecosmopolitangrill.com/
 google_maps: https://maps.app.goo.gl/LeE736LPv867mfsD7

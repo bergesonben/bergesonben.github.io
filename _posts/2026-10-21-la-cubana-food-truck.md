@@ -5,7 +5,7 @@ section: eating-out
 description: Cuban food truck. Got the sampler platter and a Miami Cuban sandwich for a quick office lunch.
 place: Utah
 cuisine: [Cuban, Food Truck]
-price: $10-20
+price: $10-$20
 verdict: ★★★★☆
 website: https://lacubanaslc.com/
 google_maps: https://www.google.com/maps/search/?api=1&query=La+Cubana+Food+Truck+%26+Catering&query_place_id=ChIJ6WMaHVz3UocRdXBL2aIeE5g

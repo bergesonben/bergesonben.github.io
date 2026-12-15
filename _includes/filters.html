@@ -13,6 +13,10 @@ Params: section, posts
   {%- for s in scale %}{% if raw contains s %}{% assign ordered = ordered | push: s %}{% endif %}{% endfor -%}
   {%- for v in raw %}{% unless scale contains v %}{% assign ordered = ordered | push: v %}{% endunless %}{% endfor -%}
   {%- assign raw = ordered -%}
+  {%- elsif f.key == "price" %}{% comment %}Cheapest first, in _data/prices.yml order.{% endcomment %}
+  {%- assign ordered = "" | split: "" -%}
+  {%- for s in site.data.prices %}{% if raw contains s %}{% assign ordered = ordered | push: s %}{% endif %}{% endfor -%}
+  {%- assign raw = ordered -%}
   {%- endif %}
   {%- if raw.size > 0 %}
   <div class="filter-group" role="group" aria-label="Filter by {{ f.label | downcase }}" data-filter-group="{{ f.key }}">

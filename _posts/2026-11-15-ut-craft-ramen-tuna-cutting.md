@@ -5,7 +5,7 @@ restaurant: ut-craft-ramen
 date: 2026-11-15
 section: eating-out
 cuisine: Sushi
-price: $100-$150
+price: $100+
 description: Bluefin tuna cutting show and tuna course at UT Craft Ramen in Sandy. Worth seeing once as a spectacle, not as a meal.
 verdict: ★★★☆☆
 ratings:

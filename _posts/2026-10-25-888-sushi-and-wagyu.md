@@ -5,7 +5,7 @@ date: 2026-10-25
 description: All-you-can-eat sushi and tabletop wagyu BBQ in Las Vegas Chinatown
 place: [Las Vegas]
 cuisine: [Japanese, AYCE]
-price: $30-$40
+price: $30-$50
 verdict: ★★★★☆
 website: https://888sushiwagyu.com/
 google_maps: https://maps.app.goo.gl/BLgMETzX9SmND9vh8
