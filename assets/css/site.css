@@ -205,6 +205,9 @@ a.tag:hover { color: var(--text); }
 .archive-title { flex: 1 1 240px; font-size: 19px; font-weight: 600; }
 .archive-row:hover .archive-title { color: var(--accent); }
 .archive-section { font-size: 13px; color: var(--muted); }
+.archive[hidden] { display: none; }
+.view-toggle { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.view-toggle[hidden] { display: none; }
 
 /* Garage + bookshelf */
 .garage, .bookshelf { flex: 1 1 460px; padding: 32px; display: flex; flex-direction: column; gap: 20px; }

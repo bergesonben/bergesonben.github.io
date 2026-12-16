@@ -13,8 +13,28 @@ filters:
   <div class="section-head">
     <div class="section-title"><h1>All posts</h1></div>
   </div>
+  <div class="view-toggle" role="group" aria-label="View" data-view-toggle hidden>
+    <span class="filter-label mono">View</span>
+    <button type="button" class="chip mono" data-view="cards" aria-pressed="true">Cards</button>
+    <button type="button" class="chip mono" data-view="list" aria-pressed="false">List</button>
+  </div>
   {% include filters.html section=page posts=en_posts %}
-  <div class="archive" data-filterable>
+  <div data-filterable>
+  <div class="archive" data-view-panel="cards">
+  {%- for y in years %}
+  <div class="archive-year" data-filter-block>
+    <h2 class="archive-year-label mono">{{ y.name }}</h2>
+    <div class="grid-cards grid-latest">
+      {%- for post in y.items %}
+      {% include card.html post=post show_section=true %}
+      {%- endfor %}
+    </div>
+  </div>
+  {%- else %}
+  <p class="empty">Nothing here yet. Check back soon.</p>
+  {%- endfor %}
+  </div>
+  <div class="archive" data-view-panel="list" hidden>
   {%- for y in years %}
   <div class="archive-year" data-filter-block>
     <h2 class="archive-year-label mono">{{ y.name }}</h2>
@@ -29,9 +49,8 @@ filters:
       {%- endfor %}
     </div>
   </div>
-  {%- else %}
-  <p class="empty">Nothing here yet. Check back soon.</p>
   {%- endfor %}
+  </div>
   </div>
   <p class="empty" data-empty hidden>Nothing matches that filter yet.</p>
 </section>
