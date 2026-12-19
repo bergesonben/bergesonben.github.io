@@ -1,0 +1,18 @@
+{%- comment -%}
+Sets `by_activity` to include.posts, newest activity first. A post's activity date is the
+latest date in its `updates:` list, else its `date`. Ties keep include.posts' order.
+{%- endcomment -%}
+{%- assign a_keys = "" | split: "" -%}
+{%- for p in include.posts -%}
+{%- include last-update.html updates=p.updates -%}
+{%- assign a_date = lu_date | default: p.date -%}
+{%- assign a_tie = 100000 | minus: forloop.index -%}
+{%- capture a_key %}{{ a_date | date: "%Y%m%d%H%M%S" }}|{{ a_tie }}|{{ forloop.index0 }}{% endcapture -%}
+{%- assign a_keys = a_keys | push: a_key -%}
+{%- endfor -%}
+{%- assign a_keys = a_keys | sort | reverse -%}
+{%- assign by_activity = "" | split: "" -%}
+{%- for k in a_keys -%}
+{%- assign a_i = k | split: "|" | last | plus: 0 -%}
+{%- assign by_activity = by_activity | push: include.posts[a_i] -%}
+{%- endfor -%}

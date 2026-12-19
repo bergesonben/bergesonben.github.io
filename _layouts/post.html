@@ -4,6 +4,17 @@ layout: default
 {%- include lang.html -%}
 {%- comment -%} Fails the build: every published post needs a description. {%- endcomment -%}
 {%- unless page.description or page.draft -%}{% include ERROR-no-description-in-{{ page.slug }} %}{%- endunless -%}
+{%- comment -%} Fails the build: an `updates:` item has no date, or two share a day (feed entry ids use the day). {%- endcomment -%}
+{%- assign update_days = "" | split: "" -%}
+{%- for u in page.updates -%}
+{%- unless u.date %}{% include ERROR-update-without-date-in-{{ page.slug }} %}{% endunless -%}
+{%- assign update_day = u.date | date: "%Y-%m-%d" -%}
+{%- if update_days contains update_day %}{% include ERROR-two-updates-on-one-day-in-{{ page.slug }} %}{% endif -%}
+{%- assign update_days = update_days | push: update_day -%}
+{%- endfor -%}
+{%- include last-update.html updates=page.updates -%}
+{%- assign page_update_order = lu_order -%}
+{%- assign page_last_update = lu_date -%}
 {%- assign sec = sections | where: "id", page.section | first -%}
 <article class="post">
   <header class="post-header">
@@ -27,6 +38,7 @@ layout: default
     {%- endif %}
     <div class="post-meta mono">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {%- if page_last_update %} · {{ ui.updated | capitalize }} <time datetime="{{ page_last_update | date_to_xmlschema }}">{{ page_last_update | date: "%B %-d, %Y" }}</time>{% endif %}
       {%- if page.restaurant %} · event at <a href="{{ venue.url | relative_url }}">{{ venue.title }}</a>{% endif %}
     </div>
     {%- if page.section == "eating-out" %}
@@ -84,6 +96,17 @@ layout: default
     {{ content }}
   </div>
   <footer class="post-footer">
+    {%- if page.updates.size > 0 %}
+    <div class="post-updates" id="updates">
+      <h2 class="mono">{{ ui.updates }}</h2>
+      <ul>
+        {%- for u_i in page_update_order %}
+        {%- assign u = page.updates[u_i] %}
+        <li><time class="mono" datetime="{{ u.date | date_to_xmlschema }}">{{ u.date | date: ui.date }}</time> {{ u.note | markdownify | remove: "<p>" | remove: "</p>" | strip }}</li>
+        {%- endfor %}
+      </ul>
+    </div>
+    {%- endif %}
     {%- if page.tags.size > 0 and sec %}
     <div class="tags">
       {%- for t in page.tags %}

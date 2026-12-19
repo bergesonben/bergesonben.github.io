@@ -1,0 +1,3 @@
+{%- comment -%} A card's date: the post's `date`, or "updated <latest update>" when it has `updates:`. Params: post (the English post) {%- endcomment -%}
+{%- include last-update.html updates=include.post.updates -%}
+{%- if lu_date %}{{ ui.updated }} {{ lu_date | date: ui.date }}{% else %}{{ include.post.date | date: ui.date }}{% endif -%}

@@ -16,6 +16,7 @@ en:
   now_aria: What I'm up to now
   now: NOW
   updated: updated
+  updates: Updates
   latest: Latest
   posts_in_english: ""
   all_posts_link: all posts →
@@ -57,6 +58,7 @@ zh-TW:
   now_aria: 我最近在忙什麼
   now: 近況
   updated: 更新於
+  updates: 更新紀錄
   latest: 最新文章
   posts_in_english: 文章目前只有英文版。
   all_posts_link: 所有文章 →

@@ -5,7 +5,7 @@
   <img class="card-img" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: '' | escape }}" loading="lazy">
   {%- endif %}
   <div class="card-body">
-    <div class="card-label mono">{% if include.show_section and sec %}{{ sec.nav | upcase }} · {% endif %}{{ post.date | date: ui.date | upcase }}</div>
+    <div class="card-label mono">{% if include.show_section and sec %}{{ sec.nav | upcase }} · {% endif %}{% capture pd %}{% include post-date.html post=include.post %}{% endcapture %}{{ pd | upcase }}</div>
     <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
     {%- if post.description %}<p>{{ post.description }}</p>{% endif %}
     {%- if post.tags.size > 0 %}

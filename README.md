@@ -15,8 +15,13 @@ description: One line saying what the post is ("Mexican restaurant in Sandy …"
 image: /assets/img/posts/fj-cowl.jpg   # optional cover photo
 image_alt: The repainted cowl panel next to the windshield
 easter_egg: The cowl is still out there on I-15.   # optional; title hover text + hidden ※ in the footer
+updates:                  # optional; one item per later change to the post
+  - date: 2026-12-18      # a day, YYYY-MM-DD; one update per day
+    note: Second visit, for breakfast. Added the Sausage Breakfast Sandwich and Chai.
 ---
 ```
+
+Each `updates` item adds an "Updated" date to the post's header, a line in its Updates footer, and its own RSS entry ("Updated: <title>", with the note as the summary). The latest update date also moves the post up the home page and section lists, and its cards show "updated <date>". The archive stays in publish order. `feed.xml` builds the feed; jekyll-feed skips generating one while that file exists.
 
 Extra fields by section:
 

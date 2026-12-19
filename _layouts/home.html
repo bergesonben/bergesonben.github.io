@@ -2,10 +2,11 @@
 layout: default
 ---
 {%- include lang.html -%}
-{%- assign tinkering = en_posts | where: "section", "tinkering" -%}
-{%- assign kitchen = en_posts | where: "section", "kitchen" -%}
-{%- assign eating = en_posts | where: "section", "eating-out" -%}
-{%- assign reading = en_posts | where: "section", "reading" -%}
+{%- include sort-by-activity.html posts=en_posts -%}
+{%- assign tinkering = by_activity | where: "section", "tinkering" -%}
+{%- assign kitchen = by_activity | where: "section", "kitchen" -%}
+{%- assign eating = by_activity | where: "section", "eating-out" -%}
+{%- assign reading = by_activity | where: "section", "reading" -%}
 {%- assign s_tinker = sections | where: "id", "tinkering" | first -%}
 {%- assign s_kitchen = sections | where: "id", "kitchen" | first -%}
 {%- assign s_eating = sections | where: "id", "eating-out" | first -%}
@@ -50,7 +51,7 @@ layout: default
   <p class="lede">{{ ui.posts_in_english }}</p>
   {%- endif %}
   <div class="grid-cards grid-latest">
-    {%- for post in en_posts limit: 4 %}
+    {%- for post in by_activity limit: 4 %}
     {% include card.html post=post show_section=true %}
     {%- endfor %}
   </div>

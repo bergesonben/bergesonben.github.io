@@ -1,0 +1,18 @@
+{%- comment -%}
+Sets `lu_order` to the indexes of include.updates, newest first, and `lu_date` to the newest
+date (nil if none). Sorts on formatted dates: YAML gives a mix of Date, Time and String, and
+Liquid's `sort` fails comparing them.
+{%- endcomment -%}
+{%- assign lu_keys = "" | split: "" -%}
+{%- for u in include.updates -%}
+{%- capture lu_key %}{{ u.date | date: "%Y%m%d%H%M%S" }}|{{ forloop.index0 }}{% endcapture -%}
+{%- assign lu_keys = lu_keys | push: lu_key -%}
+{%- endfor -%}
+{%- assign lu_keys = lu_keys | sort | reverse -%}
+{%- assign lu_order = "" | split: "" -%}
+{%- for k in lu_keys -%}
+{%- assign lu_i = k | split: "|" | last | plus: 0 -%}
+{%- assign lu_order = lu_order | push: lu_i -%}
+{%- endfor -%}
+{%- assign lu_date = nil -%}
+{%- if lu_order.size > 0 %}{% assign lu_i = lu_order | first %}{% assign lu_date = include.updates[lu_i].date %}{% endif -%}

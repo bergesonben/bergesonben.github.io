@@ -13,6 +13,6 @@
     <div class="card-label food mono">{{ place | join: ", " | upcase }}{% if cuisine %} · {{ cuisine | join: ", " | upcase }}{% endif %}{% if price %} · <span title="{{ ui.price_basis | escape }}">{{ price }}</span>{% endif %}</div>
     <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
     {%- if post.verdict %}<p>{% include stars.html value=post.verdict %}</p>{% elsif post.description %}<p>{{ post.description }}</p>{% endif %}
-    <div class="card-foot mono">{{ post.date | date: ui.date }}{% if events.size > 0 %} · {{ events.size }} {% if events.size > 1 %}{{ ui.events }}{% else %}{{ ui.event }}{% endif %}{% endif %}</div>
+    <div class="card-foot mono">{% include post-date.html post=include.post %}{% if events.size > 0 %} · {{ events.size }} {% if events.size > 1 %}{{ ui.events }}{% else %}{{ ui.event }}{% endif %}{% endif %}</div>
   </div>
 </article>
