@@ -53,5 +53,3 @@ image_alt: A golden brown loaf of sandwich bread cooling on a wire rack on the s
 
 - 12/13/26 batch: first time baking in the oven instead of the bread machine. Used a longer in length and a shorter in height loaf pan. On the top rack, too close to the top element: the top browned too fast, by the 20-minute mark, before the rest was cooked.
 - 12/15/26 batch: middle rack. Turned out perfect: at 30 minutes the outside was the right color and the center read 190 ℉.
-
-TODO: attribution for the original bread machine recipe.
