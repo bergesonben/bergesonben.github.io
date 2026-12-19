@@ -22,6 +22,7 @@ image_alt: A golden brown loaf of sandwich bread cooling on a wire rack on the s
 - 3 tbsp (35 g) sugar
 - 1 ½ tsp salt
 - 1 ⅛ tsp instant or active dry yeast
+- Melted butter for brushing (optional)
 
 ## Steps
 
@@ -47,7 +48,9 @@ image_alt: A golden brown loaf of sandwich bread cooling on a wire rack on the s
 ### Bake (30 minutes)
 
 1. Bake on the middle rack at 350 ℉ for 30 minutes, until the outside is golden brown and the center of the loaf reads 190 ℉.
-2. Let the bread cool in the pan for about 5 minutes, then turn it out onto a wire rack. Let it cool completely before slicing.
+2. Let the bread cool in the pan for about 5 minutes, then turn it out onto a wire rack.
+3. (Optional) While it cools, brush the top with melted butter.
+4. Let it cool completely before slicing.
 
 ## Notes
 
