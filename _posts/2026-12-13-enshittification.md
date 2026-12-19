@@ -4,7 +4,7 @@ section: reading
 tags: [tech, antitrust, nonfiction]
 description: Notes on Enshittification, Cory Doctorow's book on why tech platforms got worse and what to do about it.
 book: "Enshittification: Why Everything Suddenly Got Worse and What to Do About It"
-author: Cory Doctorow
+book_author: Cory Doctorow
 rating: ★★★⯪☆
 goodreads: https://www.goodreads.com/review/show/9115714483
 image: /assets/img/posts/enshittification/cover.jpg

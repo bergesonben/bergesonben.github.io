@@ -7,7 +7,7 @@
       <img class="book-card-cover" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: '' | escape }}" loading="lazy">
       <div class="book-card-meta">
         <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        {%- if post.author %}<p class="book-card-author">{{ post.author }}</p>{% endif %}
+        {%- if post.book_author %}<p class="book-card-author">{{ post.book_author }}</p>{% endif %}
         {%- if post.rating %}<p>{% include stars.html value=post.rating %}</p>{% endif %}
       </div>
     </div>

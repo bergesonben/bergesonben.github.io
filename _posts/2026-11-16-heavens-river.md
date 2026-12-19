@@ -4,7 +4,7 @@ section: reading
 tags: [bobiverse, sci-fi]
 description: Notes on Heaven's River, the fourth Bobiverse book by Dennis E. Taylor.
 book: "Heaven's River (Bobiverse, #4)"
-author: Dennis E. Taylor
+book_author: Dennis E. Taylor
 rating: ★★★⯪☆
 goodreads: https://www.goodreads.com/review/show/9072235955
 image: /assets/img/posts/heavens-river/cover.jpg
