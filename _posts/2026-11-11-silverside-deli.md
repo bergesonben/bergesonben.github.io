@@ -16,8 +16,15 @@ menu:
     rating: ★★★★☆
   - item: Hand Cut Fries (Cajun)
     rating: ★★★★☆
-image: /assets/img/posts/silverside-deli/cider-braised-pork-belly.jpg
-image_alt: A cider braised pork belly hoagie cut in half, showing pork belly, mostarda, and radicchio and cabbage slaw, in a paper-lined basket
+  - item: Sausage Breakfast Sandwich
+    rating: ★★★★☆
+  - item: Chai
+    rating: ★★★☆☆
+image: /assets/img/posts/silverside-deli/sausage-breakfast-sandwich.jpg
+image_alt: A breakfast sandwich with a sausage patty, hash brown, scrambled egg and melted cheese on ciabatta, in a red checkered paper-lined basket
+updates:
+  - date: 2026-12-18
+    note: Second visit, for breakfast. Added the Sausage Breakfast Sandwich and Chai.
 easter_egg: As of this writing, if you go to the executive chef's instagram page, you'll be greeted with a Christmas-themed Barry Wood meme.
 ---
 
@@ -39,6 +46,16 @@ My friend ordered this one. No picture.
 
 ![A basket of Cajun-seasoned hand cut fries with a cup of house fry sauce](/assets/img/posts/silverside-deli/hand-cut-fries.jpg)
 
-## Conclusion
+## Sausage Breakfast Sandwich
 
-I came here a few years ago for the breakfast sandwiches. They were phenomenal, five stars, and back then I would have given the restaurant five stars too. This time the pork belly special was a three, but the Korean fried chicken and the Cajun fries held up. Four stars now.
+> House made sweet and smokey chipotle sauce, sausage, American cheese enveloped in scrambled eggs, chives, hash brown patty, on ciabatta. ($12)
+
+![A breakfast sandwich with a sausage patty, hash brown, scrambled egg and melted cheese on ciabatta](/assets/img/posts/silverside-deli/sausage-breakfast-sandwich.jpg)
+
+I had this for the second time on 12/18/26 and I still love it. It's the second best breakfast sandwich I've had, just behind Eggslut in Las Vegas. However, it didn't feel like it quite lived up to the hype in my head from the first time I came. I don't think that the quality went down, I think I overhyped it in my head.
+
+## Chai
+
+> 12oz or 16oz (+$.50) ($4.75)
+
+![An iced chai latte in a clear plastic cup with a pink-wrapped straw resting on the lid](/assets/img/posts/silverside-deli/chai-latte.jpg)
