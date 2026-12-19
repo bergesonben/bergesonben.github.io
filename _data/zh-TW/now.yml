@@ -1,12 +1,12 @@
 # Chinese Now card. The homepage shows the English one while this `updated` is older than _data/now.yml's.
-updated: 2026-12-11
+updated: 2026-12-17
 groups:
   - label: 動手做
     items:
       - 加強個人網路和軟體的資安
   - label: 閱讀
     items:
-      - 狄更斯《小氣財神》
+      - 霍金《時間簡史》
       - "Adam Swift《Political Philosophy: A Beginners' Guide for Students and Politicians》"
   - label: 計畫中
     items:

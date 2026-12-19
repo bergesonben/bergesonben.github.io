@@ -1,12 +1,12 @@
 # The "Now" card on the homepage. Edit freely; bump `updated` when you do.
-updated: 2026-12-11
+updated: 2026-12-17
 groups:
   - label: Tinkering
     items:
       - Shoring up personal network and software security
   - label: Reading
     items:
-      - A Christmas Carol by Charles Dickens
+      - A Brief History of Time by Stephen Hawking
       - "Political Philosophy: A Beginners' Guide for Students and Politicians by Adam Swift"
   - label: Planning
     items:
