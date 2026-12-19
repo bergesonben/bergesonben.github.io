@@ -10,11 +10,8 @@ image_alt: A golden brown loaf of sandwich bread cooling on a wire rack on the s
 
 ![A golden brown loaf of sandwich bread cooling on a wire rack on the stovetop](/assets/img/posts/sandwich-bread/bread.jpg)
 
-- White sandwich loaf enriched with milk, half and half and butter
-- Started as a bread machine recipe; baked it start to finish in the machine for months
-- Now the machine only makes the dough: shape it, let it rise in a loaf pan, bake it in the oven
 - Yeast cut from 1 ½ tsp to 1 ⅛ tsp for altitude (about 4,500 ft in Sandy) so the top doesn't over-proof
-- Bread flour measured by weight
+- I measure the milk, half and half, bread flour, and sugar using their weights. 
 
 ## Ingredients
 
@@ -28,16 +25,13 @@ image_alt: A golden brown loaf of sandwich bread cooling on a wire rack on the s
 
 ## Steps
 
-### Mise en place
+### Make the dough
 
-1. Measure out the 1 cup (225 g) milk and ⅓ cup (75 g) half and half. If your bread machine has no preheat cycle, warm them to lukewarm.
-2. Set out the 3 tbsp (45 g) butter to soften.
-3. Weigh out the 450 g bread flour and 35 g sugar. Measure out the 1 ½ tsp salt and 1 ⅛ tsp yeast.
-
-### Dough cycle
-
-1. Put the 1 cup milk, ⅓ cup half and half, 3 tbsp butter, 450 g bread flour, 35 g sugar, 1 ½ tsp salt and 1 ⅛ tsp yeast into the bread machine pan, in the order the manufacturer recommends.
-2. Select the Dough cycle and press Start.
+1. Weigh the 225 g milk and 75 g half and half in a mug and warm it in the microwave for one minute, then place in bread maker pan.
+2. Place 3 tbsp (45 g) of butter in a small dish and microwave for 30 seconds, then add to break maker pan.
+3. Add 450 g bread flour and 35 g sugar to the pan. 
+4. Add the 1 ½ tsp salt and 1 ⅛ tsp yeast to the top of the pan.
+5. Select the Dough cycle and press Start.
 
 ### Shape
 
@@ -52,11 +46,12 @@ image_alt: A golden brown loaf of sandwich bread cooling on a wire rack on the s
 
 ### Bake (30 minutes)
 
-1. Bake at 350 ℉ for 30 minutes.
+1. Bake on the middle rack at 350 ℉ for 30 minutes, until the outside is golden brown and the center of the loaf reads 190 ℉.
 2. Let the bread cool in the pan for about 5 minutes, then turn it out onto a wire rack. Let it cool completely before slicing.
 
 ## Notes
 
-- 12/13/26 batch: first time baking in the oven instead of the bread machine. Used a longer and a shorter loaf pan. On the top rack, too close to the top element: the top browned too fast, by the 20-minute mark, before the rest was cooked. Next time: middle rack.
+- 12/13/26 batch: first time baking in the oven instead of the bread machine. Used a longer in length and a shorter in height loaf pan. On the top rack, too close to the top element: the top browned too fast, by the 20-minute mark, before the rest was cooked.
+- 12/15/26 batch: middle rack. Turned out perfect: at 30 minutes the outside was the right color and the center read 190 ℉.
 
 TODO: attribution for the original bread machine recipe.
