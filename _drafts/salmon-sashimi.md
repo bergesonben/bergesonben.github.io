@@ -4,15 +4,12 @@ section: kitchen
 cuisine: Japanese
 time_minutes: 75
 description: A recipe for curing a Costco farm-raised salmon fillet in salt and sugar, then rinsing, drying and freezing it in portions for sashimi.
-image: # TODO: photo of sliced sashimi
-image_alt:
+image: /assets/img/posts/salmon-sashimi/salmon-nigiri.jpg
+image_alt: Two pieces of salmon nigiri on a black speckled plate
+easter_egg: I have such a shiny coat!
 ---
 
-- Costco farm-raised Atlantic salmon fillet, cured at home for sashimi
-- Based on the method from The Sushi Guy ([@photogami](https://www.tiktok.com/@photogami)) on TikTok
-- Made it many times but never wrote it down; this is reconstructed from memory after a long gap
-- The salt and sugar pull moisture out of the fish, which firms it up
-- All 6 pieces go in the freezer; thaw one in the fridge the day before you want it
+![Two pieces of salmon nigiri on a black speckled plate](/assets/img/posts/salmon-sashimi/salmon-nigiri.jpg)
 
 ## Ingredients
 
@@ -21,39 +18,18 @@ image_alt:
 - 1 tbsp sugar
 
 ## Steps
-
-### Mise en place
-
 1. Mix 1 tbsp table salt and 1 tbsp sugar in a small bowl.
-2. Fill 2 large bowls with cold tap water for rinsing.
-3. Set a rack on a sheet pan.
-4. Set out paper towels for drying and 6 sheets of parchment paper for wrapping.
-5. Cut the fillet crosswise into 6 pieces.
+2. Cut the fillet into 6 pieces.
+3. Set the 6 pieces on a rack over a sheet pan and cover every side with the 1 tbsp salt and 1 tbsp sugar mix.
+4. Refrigerate for 45 minutes.
+5. Rinse each piece thoroughly in a bowl of cold tap water to wash off the cure.
+6. Move it to a second bowl of cold tap water and rinse again.
+7. Pat each piece completely dry with paper towels.
+8. Wrap each piece in parchment paper or paper towels and place in freezer. 
+9. Move a frozen piece to the fridge the day before you want to eat it, and let it thaw there.
+10. Slice it thinly at an angle.
 
-### Cure
-
-1. Set the 6 pieces on the rack and cover every side with the 1 tbsp salt and 1 tbsp sugar mix.
-2. Refrigerate for 45 minutes.
-
-### Rinse
-
-1. Rinse each piece thoroughly in the first bowl of cold water to wash off the cure.
-2. Move it to the second bowl and rinse again.
-
-### Dry and wrap
-
-1. Pat each piece completely dry with paper towels.
-2. Slice off a few pieces to eat now, if you want.
-3. Wrap each piece in a sheet of parchment paper.
-
-### Freeze
-
-1. Put all 6 wrapped pieces in the freezer.
-
-### Serve
-
-1. Move a frozen piece to the fridge the day before you want to eat it, and let it thaw there.
-2. Slice it thinly at an angle.
+![Thin, angled slices of cured salmon on a white cutting board](/assets/img/posts/salmon-sashimi/sliced-salmon.jpg)
 
 ## Notes
 
