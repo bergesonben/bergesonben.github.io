@@ -38,3 +38,5 @@ description: A recipe for a Taiwanese oyster omelet with a chewy tapioca batter,
 2. Pour the batter over them and fry until it turns clear and the edges crisp.
 3. Crack an egg on top, break the yolk gently and add a handful of bok choy. Flip and fry until everything is cooked and fragrant.
 4. Plate it, spoon the sauce over and eat it hot.
+
+Adapted from Chelsea Tsai's [Oyster Omelets 蚵仔煎](https://yunhai.shop/blogs/recipes/oyster-omelets-%E8%9A%B5%E4%BB%94%E7%85%8E) on Yun Hai.

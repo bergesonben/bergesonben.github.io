@@ -175,3 +175,5 @@ Use this in place of the 10.5 oz can. It makes about the same amount, and is hal
 1. Whisk the 1 cup milk and 2 tbsp cornstarch in a small saucepan until smooth, then add the 1 ½ tbsp butter, 1 tsp bouillon, ½ tsp salt, ⅛ tsp pepper, ¼ tsp onion powder, ¼ tsp garlic powder and ⅛ tsp parsley.
 2. Bring to a boil over medium, stirring often, and simmer 30 seconds more to thicken.
 3. Let it cool a little before using. It can be made a day ahead; stir it well first.
+
+Adapted from [Tastes Better From Scratch](https://tastesbetterfromscratch.com/funeral-potatoes/).
