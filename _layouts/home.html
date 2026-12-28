@@ -51,8 +51,8 @@ layout: default
   <p class="lede">{{ ui.posts_in_english }}</p>
   {%- endif %}
   <div class="grid-cards grid-latest">
-    {%- for post in by_activity limit: 4 %}
-    {% include card.html post=post show_section=true %}
+    {%- for list_post in by_activity limit: 4 %}
+    {% include card.html post=list_post show_section=true %}
     {%- endfor %}
   </div>
 </section>
@@ -71,8 +71,8 @@ layout: default
   </div>
   {%- if tinkering.size > 0 %}
   <div class="grid-cards">
-    {%- for post in tinkering limit: 3 %}
-    {% include post-card.html post=post %}
+    {%- for list_post in tinkering limit: 3 %}
+    {% include post-card.html post=list_post %}
     {%- endfor %}
   </div>
   {%- endif %}
@@ -90,8 +90,8 @@ layout: default
     <p class="lede">{{ s_kitchen.blurb }}</p>
   </div>
   <div class="tile recipe-list">
-    {%- for post in kitchen limit: 3 %}
-    {% include recipe-row.html post=post index=forloop.index %}
+    {%- for list_post in kitchen limit: 3 %}
+    {% include recipe-row.html post=list_post index=forloop.index %}
     {%- else %}
     <p class="empty">{{ ui.recipe_box_empty }}</p>
     {%- endfor %}
@@ -105,8 +105,8 @@ layout: default
   <p class="lede">{{ s_eating.blurb }}</p>
   {%- if eating.size > 0 %}
   <div class="grid-cards">
-    {%- for post in eating limit: 3 %}
-    {% include restaurant-card.html post=post %}
+    {%- for list_post in eating limit: 3 %}
+    {% include restaurant-card.html post=list_post %}
     {%- endfor %}
   </div>
   {%- else %}

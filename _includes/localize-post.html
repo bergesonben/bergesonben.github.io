@@ -1,4 +1,5 @@
-{%- comment -%} Sets `post` to include.post's translation in the page's language, or include.post if it has none. {%- endcomment -%}
+{%- comment -%} Sets `post` to include.post's translation in the page's language, or include.post if it has none.
+A caller's `for` variable can't be named `post`: it would hide this one. {%- endcomment -%}
 {%- assign post = include.post -%}
 {%- if post.lang != lang -%}
 {%- assign l_url = post.url | prepend: ui.prefix -%}

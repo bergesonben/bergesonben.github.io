@@ -14,14 +14,14 @@ filterable: true
   {% include filters.html section=sec posts=posts %}
   {%- if sec.card == "recipe" %}
   <div class="tile recipe-list" data-filterable>
-    {%- for post in posts %}
-    {% include recipe-row.html post=post index=forloop.index %}
+    {%- for list_post in posts %}
+    {% include recipe-row.html post=list_post index=forloop.index %}
     {%- endfor %}
   </div>
   {%- else %}
   <div class="grid-cards" data-filterable>
-    {%- for post in posts %}
-    {% include card.html post=post %}
+    {%- for list_post in posts %}
+    {% include card.html post=list_post %}
     {%- endfor %}
   </div>
   {%- endif %}

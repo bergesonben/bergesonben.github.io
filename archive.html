@@ -25,8 +25,8 @@ filters:
   <div class="archive-year" data-filter-block>
     <h2 class="archive-year-label mono">{{ y.name }}</h2>
     <div class="grid-cards grid-latest">
-      {%- for post in y.items %}
-      {% include card.html post=post show_section=true %}
+      {%- for list_post in y.items %}
+      {% include card.html post=list_post show_section=true %}
       {%- endfor %}
     </div>
   </div>

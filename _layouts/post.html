@@ -37,8 +37,8 @@ layout: default
     {%- assign events = en_posts | where: "restaurant", page.slug -%}
     {%- endif %}
     <div class="post-meta mono">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-      {%- if page_last_update %} · {{ ui.updated | capitalize }} <time datetime="{{ page_last_update | date_to_xmlschema }}">{{ page_last_update | date: "%B %-d, %Y" }}</time>{% endif %}
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: ui.long_date }}</time>
+      {%- if page_last_update %} · {{ ui.updated | capitalize }} <time datetime="{{ page_last_update | date_to_xmlschema }}">{{ page_last_update | date: ui.long_date }}</time>{% endif %}
       {%- if page.restaurant %} · event at <a href="{{ venue.url | relative_url }}">{{ venue.title }}</a>{% endif %}
     </div>
     {%- if page.section == "eating-out" %}
@@ -115,7 +115,7 @@ layout: default
     </div>
     {%- endif %}
     {%- if sec %}
-    <a class="mono back" href="{{ sec.url | relative_url }}">← more {{ sec.nav }}</a>
+    <a class="mono back" href="{{ sec.url | relative_url }}">{{ ui.more }}{{ sec.nav }}</a>
     {%- endif %}
     {%- if page.easter_egg %}
     <details class="egg">

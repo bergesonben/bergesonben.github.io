@@ -5,7 +5,7 @@ permalink: /feed.xml
 <?xml version="1.0" encoding="utf-8"?>
 {%- comment -%}
 Replaces jekyll-feed's generated feed (it skips generating when this file exists).
-Same entries as jekyll-feed, plus one entry per `updates:` item, so readers see the update as new.
+Same entries as jekyll-feed, English posts only, plus one entry per `updates:` item, so readers see the update as new.
 {%- endcomment -%}
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.lang }}">
   <generator uri="https://jekyllrb.com/" version="{{ jekyll.version }}">Jekyll</generator>
@@ -18,7 +18,7 @@ Same entries as jekyll-feed, plus one entry per `updates:` item, so readers see 
   <author>
     <name>{{ site.author.name | xml_escape }}</name>
   </author>
-  {%- assign posts = site.posts %}
+  {%- assign posts = site.posts | where: "lang", site.lang %}
   {%- unless site.show_drafts %}{% assign posts = posts | where_exp: "post", "post.draft != true" %}{% endunless %}
   {%- comment -%} Keys sort newest first: date|tiebreak|post index|update index (-1 for the post itself). {%- endcomment -%}
   {%- assign keys = "" | split: "" %}

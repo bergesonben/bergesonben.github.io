@@ -1,12 +1,13 @@
 # Interface text, by language. The keys are the `lang` values pages use.
 #   name    the language's name in itself, shown in the language switcher.
 #   prefix  URL prefix for that language's pages ("" for English).
-#   date, month  strftime formats.
+#   date, month, long_date  strftime formats.
 en:
   name: English
   prefix: ""
   date: "%b %-d, %Y"
   month: "%b %Y"
+  long_date: "%B %-d, %Y"
   skip: Skip to content
   all_posts: all posts
   about: about
@@ -17,6 +18,7 @@ en:
   now: NOW
   updated: updated
   updates: Updates
+  more: "← more "
   latest: Latest
   posts_in_english: ""
   all_posts_link: all posts →
@@ -49,6 +51,7 @@ zh-TW:
   prefix: /zh
   date: "%Y年%-m月%-d日"
   month: "%Y年%-m月"
+  long_date: "%Y年%-m月%-d日"
   skip: 跳到主要內容
   all_posts: 所有文章
   about: 關於我
@@ -59,6 +62,7 @@ zh-TW:
   now: 近況
   updated: 更新於
   updates: 更新紀錄
+  more: "← 更多"
   latest: 最新文章
   posts_in_english: 文章目前只有英文版。
   all_posts_link: 所有文章 →
