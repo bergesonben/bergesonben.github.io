@@ -330,6 +330,9 @@ a.tag:hover { color: var(--text); }
 .prose ul, .prose ol { padding-left: 1.3em; }
 .prose li + li { margin-top: 0.4em; }
 .prose blockquote { margin: 1.4em 0; padding: 4px 0 4px 20px; border-left: 2px solid var(--dashed); color: var(--muted); }
+.prose .claude-says { padding: 14px 20px 16px; border-left: 3px solid var(--accent); border-radius: 0 12px 12px 0; background: var(--tile); color: var(--text-2); }
+.claude-says > * + * { margin-top: 0.6em; }
+.claude-label { font-size: 13px; letter-spacing: 0.04em; color: var(--accent); }
 .prose code { font-family: var(--mono); font-size: 0.88em; background: var(--tile); border: 1px solid var(--border); border-radius: 6px; padding: 1px 6px; }
 .prose pre { background: var(--inset); border: 1px solid var(--border); border-radius: 12px; padding: 16px; overflow-x: auto; }
 .prose pre code { background: none; border: 0; padding: 0; }

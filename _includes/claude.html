@@ -1,0 +1,5 @@
+{%- comment -%}
+Prints something Claude said, in a labeled box. Unmarked text is the author's.
+Params: text (Markdown)
+{%- endcomment -%}
+<blockquote class="claude-says"><p class="claude-label mono">Claude</p>{{ include.text | markdownify | strip }}</blockquote>
