@@ -10,6 +10,9 @@ filterable: true
 <section class="section section-page">
   {% include section-head.html number=sec.number title=sec.title level="h1" %}
   <p class="lede">{{ sec.blurb }}</p>
+  {%- if page.quick_link %}
+  <p><a class="more mono" href="{{ page.quick_link.url | relative_url }}">{{ page.quick_link.title }} →</a></p>
+  {%- endif %}
   {%- if posts.size > 0 %}
   {% include filters.html section=sec posts=posts %}
   {%- if sec.card == "recipe" %}
