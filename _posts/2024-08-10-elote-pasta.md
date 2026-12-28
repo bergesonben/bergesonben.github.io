@@ -48,7 +48,7 @@ description: A recipe for pasta salad with seasoned chicken thigh, roasted corn,
 
 ### Sauce
 
-1. Blend 1 ⅓ cup sour cream, 1 ⅓ cup mayo, 2 chipotles, 2 tsp onion powder, 2 tsp garlic powder, 2 tsp chili powder, 1 tsp cumin, 2 tsp Tajín, the juice of 2 limes and a drizzle of honey.
+1. Blend 1 ⅓ cup sour cream, 1 ⅓ cup mayo, 2 chipotles, 2 tsp onion powder, 2 tsp garlic powder, 2 tsp chili powder, 1 ½ tsp cumin, 2 tsp Tajín, the juice of 2 limes and a drizzle of honey.
 
 ### Combine
 

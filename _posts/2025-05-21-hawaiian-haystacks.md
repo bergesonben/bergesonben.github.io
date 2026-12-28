@@ -45,7 +45,7 @@ description: A recipe for rice topped with chicken gravy and whatever toppings e
 1. In a small saucepan, whisk the 2 ½ cups milk, 1 cup water and 3 tbsp cornstarch.
 2. Add the 3 tbsp butter, 2 tsp bouillon, ½ tsp onion powder, 1 tsp garlic powder, salt and pepper.
 3. Stir often while bringing it to a gentle boil.
-4. For raw chicken: season the 3 cups with salt and pepper, add it now, turn the heat down and cook until it's done through and the sauce is as thick as gravy.
+4. For raw chicken: season the 3 cups with salt and pepper, add it now, turn the heat down and cook until it reaches 165 ℉ inside and the sauce is as thick as gravy.
 5. For leftover cooked chicken: stir it in once the gravy has thickened.
 
 ### Serve

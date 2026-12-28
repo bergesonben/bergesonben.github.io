@@ -42,7 +42,7 @@ description: A recipe for seared chicken breasts simmered on top of lemon basil 
 
 ### Simmer (about 20 minutes)
 
-1. Set the chicken on the boiling rice, cover, turn to low and simmer about 20 minutes, until the liquid is gone.
+1. Set the chicken on the boiling rice, cover, turn to low and simmer about 20 minutes, until the liquid is gone and the chicken reaches 165 ℉ inside.
 2. Scatter the last tbsp of basil over the top and serve right away.
 
 ## Sides

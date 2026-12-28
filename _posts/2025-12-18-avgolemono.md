@@ -51,3 +51,4 @@ description: A recipe for Greek lemon chicken soup with rice, thickened with egg
 
 - I used 6 thighs and two containers of broth last time.
 - ½ cup of rice wasn't enough, so it's 1 cup now.
+- Next time, try orzo in place of the rice, cooked 8–10 minutes in the broth.

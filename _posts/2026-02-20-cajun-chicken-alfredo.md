@@ -27,7 +27,7 @@ description: A recipe for farfalle in a creamy Cajun parmesan sauce with chicken
 2. Melt the 2 tbsp butter in a large pot or skillet over medium heat and cook the garlic 30 seconds.
 3. Add the chicken in pieces, with any vegetables, and the 4 tsp Cajun seasoning.
 4. Cook 3–4 minutes, until the chicken is almost done.
-5. Stir in the 1 cup milk and 4 oz cream cheese for 2–3 minutes, until the sauce is smooth.
+5. Stir in the 1 cup milk and 4 oz cream cheese for 2–3 minutes, until the sauce is smooth and the chicken reaches 165 ℉ inside.
 6. Stir in the pasta, ¾ cup parmesan, salt and pepper, and serve right away.
 
 </section>
