@@ -3,7 +3,10 @@ title: Italian Pasta Salad
 section: kitchen
 cuisine: Italian
 description: A recipe for rotini salad with salami, mozzarella pearls, olives and a homemade red wine vinegar dressing.
+image: /assets/img/posts/italian-pasta-salad/italian-pasta-salad.jpg
 ---
+
+![A large steel bowl of rotini pasta salad with salami, olives, carrot and peppers](/assets/img/posts/italian-pasta-salad/italian-pasta-salad.jpg)
 
 ## Ingredients
 
