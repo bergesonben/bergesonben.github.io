@@ -26,7 +26,7 @@ image: /assets/img/posts/century-egg-pork-congee/century-egg-pork-congee.jpg
 - 1 tsp cornstarch
 - ½ tsp white pepper, divided
 - 2 scallions
-- 2 tbsp fried shallots (油蔥酥)
+- 2 tbsp fried shallots (油蔥酥), optional topping
 - 1 tsp sesame oil
 - 1 tsp chicken bouillon
 - About 1 tsp MSG
@@ -47,7 +47,7 @@ image: /assets/img/posts/century-egg-pork-congee/century-egg-pork-congee.jpg
 2. Simmer gently with the lid ajar for about 45 minutes, stirring and scraping the bottom every 10 minutes, until thick, with grains that are soft but still visible. Add hot water if it gets too stiff. Calrose sticks more than jasmine, so keep stirring.
 3. Return to a gentle boil, drop in the pork a few strips at a time and stir 2–3 minutes, until just opaque. Longer makes it dry.
 4. Add the egg chunks and warm 1–2 minutes.
-5. Stir in the 1 tsp chicken bouillon and about 1 tsp MSG, then season with salt and the other ¼ tsp white pepper. Top with scallions, fried shallots and a few drops of sesame oil.
+5. Stir in the 1 tsp chicken bouillon and about 1 tsp MSG, then season with salt and the other ¼ tsp white pepper. Top with scallions, a few drops of sesame oil and, if you like, the fried shallots.
 
 </section>
 
