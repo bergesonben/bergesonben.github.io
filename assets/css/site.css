@@ -286,6 +286,7 @@ a.tag:hover { color: var(--text); }
 .post-header h1 { font-size: clamp(36px, 5vw, 56px); line-height: 1.02; }
 .post-meta { font-size: 13px; color: var(--muted); }
 .fact-strip { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 8px 0 0; padding: 16px 20px; background: var(--tile); border: 1px solid var(--border); border-radius: 12px; }
+.fact-strip:not(:has(div)) { display: none; }
 .fact-strip dt { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .fact-strip dd { margin: 2px 0 0; font-weight: 600; }
 .fact-wide { flex-basis: 100%; }
