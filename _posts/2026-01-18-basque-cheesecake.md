@@ -30,12 +30,20 @@ description: A recipe for a crustless, dark-topped cheesecake with cream cheese 
 3. Add the 4 eggs and 2 yolks singly, mixing each in.
 4. Mix in the 1 ¾ cups + 1 tbsp cream and the salt, then sift in the 1 tbsp flour and stir.
 
-### Bake (40–55 minutes)
+### Bake (until 155 ℉ in the middle)
 
-1. Pour into the pan and bake 40–55 minutes, depending on how soft you like the middle. The top should be golden and the center still wobbly.
+1. Pour into the pan and bake. The top should be dark golden and the center still wobbly.
+2. Start checking at 50 minutes with an instant-read thermometer in the very center. Take it out at 155 ℉; if it's lower, bake 5 minutes more and check again.
 
 ### Cool and serve
 
 1. Cool 1 hour on a wire rack.
 2. Refrigerate in the pan for several hours, ideally overnight, to set.
 3. An hour before serving, bring it to room temperature. Release the springform, fold down the paper and slice.
+
+## Notes
+
+- Very rich and very delicious. I've made it once.
+- 40–55 minutes wasn't long enough for me. The slice I cut was still liquid inside, so it went back in the oven; I didn't record for how long. I haven't tried the 155 ℉ check yet.
+
+Adapted from [Tastes Better From Scratch](https://tastesbetterfromscratch.com/basque-cheesecake/).
