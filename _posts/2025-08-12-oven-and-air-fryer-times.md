@@ -4,8 +4,6 @@ section: kitchen
 description: A lookup sheet of oven and air fryer temperatures and times.
 ---
 
-Temperatures are in ℉.
-
 ## Oven
 
 | Food | Temp | Time |
