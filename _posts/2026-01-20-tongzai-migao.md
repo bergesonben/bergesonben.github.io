@@ -24,7 +24,6 @@ description: A recipe for Taiwanese sticky rice with pork, shiitake and dried sh
 - 1 ½ tsp sesame oil
 - 3 tbsp neutral cooking oil
 - Cilantro, for garnish
-- Sweet chili sauce
 
 ### Sauce
 
@@ -39,8 +38,8 @@ description: A recipe for Taiwanese sticky rice with pork, shiitake and dried sh
 
 ### Prep
 
-1. Julienne the pork and marinate it 15–20 minutes in 1 tbsp of the soy sauce and 1 tbsp of the rice wine.
-2. Soak the shiitake until soft and slice thin. Cut the shallots into thin slices, not mince.
+1. Julienne the pork (it's easier after 30 minutes to 1 hour in the freezer) and marinate it 15–20 minutes in 1 tbsp of the soy sauce and 1 tbsp of the rice wine.
+2. Soak the shiitake until soft, either in cold water overnight or in hot water for about 15 minutes, and slice thin. Cut the shallots into thin slices, not mince.
 
 ### Cook the rice
 
