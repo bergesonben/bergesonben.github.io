@@ -12,7 +12,7 @@ description: A recipe for Greek lemon chicken soup with rice, thickened with egg
 - 1 tbsp Italian seasoning
 - 1 whole onion, diced
 - 10 cloves garlic, minced
-- ¾ cup celery, diced
+- ¾ cup celery, diced (about 2 stalks)
 - 1 carrot, diced
 - Chicken broth as needed
 - 1 cup short grain rice
