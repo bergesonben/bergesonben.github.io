@@ -3,7 +3,10 @@ title: Arroz Caldo
 section: kitchen
 cuisine: Filipino
 description: A recipe for Filipino chicken rice porridge with ginger, garlic and fish sauce.
+image: /assets/img/posts/arroz-caldo/arroz-caldo.jpg
 ---
+
+![Two blue-rimmed bowls of arroz caldo topped with sliced scallions](/assets/img/posts/arroz-caldo/arroz-caldo.jpg)
 
 <section class="recipe-version" id="last-cooked" markdown="1">
 
