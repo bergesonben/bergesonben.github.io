@@ -3,7 +3,14 @@ title: Basque Cheesecake
 section: kitchen
 cuisine: Spanish
 description: A recipe for a crustless, dark-topped cheesecake with cream cheese and mascarpone, baked hot in a springform pan.
+image: /assets/img/posts/basque-cheesecake/basque-cheesecake.jpg
 ---
+
+![A whole Basque cheesecake with a dark brown top, on parchment paper](/assets/img/posts/basque-cheesecake/basque-cheesecake.jpg)
+
+<section class="recipe-version" id="last-cooked" markdown="1">
+
+<p class="version-label mono">Last cooked · 1/19/26</p>
 
 ## Ingredients
 
@@ -40,6 +47,8 @@ description: A recipe for a crustless, dark-topped cheesecake with cream cheese 
 1. Cool 1 hour on a wire rack.
 2. Refrigerate in the pan for several hours, ideally overnight, to set.
 3. An hour before serving, bring it to room temperature. Release the springform, fold down the paper and slice.
+
+</section>
 
 ## Notes
 
