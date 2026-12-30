@@ -3,7 +3,10 @@ title: Creamy Tomato Basil Soup
 section: kitchen
 cuisine: American
 description: A recipe for tomato basil soup thickened with a golden roux and finished with parmesan and half and half.
+image: /assets/img/posts/creamy-tomato-basil-soup/creamy-tomato-basil-soup.jpg
 ---
+
+![A bowl of creamy tomato soup topped with dried herbs](/assets/img/posts/creamy-tomato-basil-soup/creamy-tomato-basil-soup.jpg)
 
 ## Ingredients
 

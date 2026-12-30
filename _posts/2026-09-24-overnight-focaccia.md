@@ -3,7 +3,10 @@ title: Overnight Focaccia
 section: kitchen
 cuisine: Italian
 description: A recipe for focaccia with an overnight rise in the fridge, baked in a 9x13 glass pan.
+image: /assets/img/posts/overnight-focaccia/overnight-focaccia.jpg
 ---
+
+![A square of golden focaccia on a blue and white plate](/assets/img/posts/overnight-focaccia/overnight-focaccia.jpg)
 
 <section class="recipe-version" id="last-cooked" markdown="1">
 
