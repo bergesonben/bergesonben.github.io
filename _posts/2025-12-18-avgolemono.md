@@ -3,7 +3,10 @@ title: Greek Avgolemono
 section: kitchen
 cuisine: Greek
 description: A recipe for Greek lemon chicken soup with rice, thickened with egg.
+image: /assets/img/posts/avgolemono/avgolemono.jpg
 ---
+
+![A bowl of avgolemono topped with parsley and olive oil, next to a croissant](/assets/img/posts/avgolemono/avgolemono.jpg)
 
 ## Ingredients
 
