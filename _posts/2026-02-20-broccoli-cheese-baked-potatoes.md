@@ -95,3 +95,5 @@ Serves 4. About 1 hour 10 minutes in all, with 10 minutes of prep.
 2. Stuff with broccoli and bacon and pour plenty of sauce over.
 
 </section>
+
+Adapted from [Tastes Better From Scratch](https://tastesbetterfromscratch.com/broccoli-ham-and-cheese-baked-potato/).
