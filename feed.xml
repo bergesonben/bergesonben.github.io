@@ -5,7 +5,8 @@ permalink: /feed.xml
 <?xml version="1.0" encoding="utf-8"?>
 {%- comment -%}
 Replaces jekyll-feed's generated feed (it skips generating when this file exists).
-Same entries as jekyll-feed, English posts only, plus one entry per `updates:` item, so readers see the update as new.
+Same entries as jekyll-feed, English posts only, plus one entry per `updates:` item, so readers see the update as new,
+and one per item in _data/feed_entries.yml.
 {%- endcomment -%}
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ site.lang }}">
   <generator uri="https://jekyllrb.com/" version="{{ jekyll.version }}">Jekyll</generator>
@@ -20,7 +21,8 @@ Same entries as jekyll-feed, English posts only, plus one entry per `updates:` i
   </author>
   {%- assign posts = site.posts | where: "lang", site.lang %}
   {%- unless site.show_drafts %}{% assign posts = posts | where_exp: "post", "post.draft != true" %}{% endunless %}
-  {%- comment -%} Keys sort newest first: date|tiebreak|post index|update index (-1 for the post itself). {%- endcomment -%}
+  {%- comment -%} Keys sort newest first: date|tiebreak|index|update index. The update index is -1 for the post itself,
+and -2 for an item of _data/feed_entries.yml, where the index counts those items. {%- endcomment -%}
   {%- assign keys = "" | split: "" %}
   {%- for post in posts %}
     {%- assign tie = 100000 | minus: forloop.index %}
@@ -32,12 +34,39 @@ Same entries as jekyll-feed, English posts only, plus one entry per `updates:` i
       {%- assign keys = keys | push: key %}
     {%- endfor %}
   {%- endfor %}
+  {%- assign item_ids = "" | split: "" %}
+  {%- for item in site.data.feed_entries %}
+    {%- comment -%} Fails the build: an item lacks a field, or two share a link and a day (the entry id). {%- endcomment -%}
+    {%- unless item.date and item.title and item.link and item.note %}{% include ERROR-feed-entry-without-date-title-link-or-note %}{% endunless %}
+    {%- capture item_id %}{{ item.link }}#{{ item.date | date: "%Y-%m-%d" }}{% endcapture %}
+    {%- if item_ids contains item_id %}{% include ERROR-two-feed-entries-for-one-link-on-one-day %}{% endif %}
+    {%- assign item_ids = item_ids | push: item_id %}
+    {%- capture key %}{{ item.date | date: "%Y%m%d%H%M%S" }}|0|{{ forloop.index0 }}|-2{% endcapture %}
+    {%- assign keys = keys | push: key %}
+  {%- endfor %}
   {%- assign keys = keys | sort | reverse %}
   {%- assign limit = site.feed.posts_limit | default: 10 %}
   {%- for key in keys limit: limit %}
     {%- assign parts = key | split: "|" %}
     {%- assign p_i = parts[2] | plus: 0 %}
     {%- assign u_i = parts[3] | plus: 0 %}
+    {%- if u_i == -2 %}
+      {%- assign item = site.data.feed_entries[p_i] %}
+      {%- assign item_title = item.title | smartify | strip_html | normalize_whitespace | xml_escape %}
+      {%- assign item_url = item.link | absolute_url %}
+  <entry xml:lang="{{ site.lang }}">
+    <title type="html">{{ item_title }}</title>
+    <link href="{{ item_url | xml_escape }}" rel="alternate" type="text/html" title="{{ item_title }}" />
+    <published>{{ item.date | date_to_xmlschema }}</published>
+    <updated>{{ item.date | date_to_xmlschema }}</updated>
+    <id>{{ item_url | xml_escape }}#feed-{{ item.date | date: "%Y-%m-%d" }}</id>
+    <author>
+      <name>{{ site.author.name | xml_escape }}</name>
+    </author>
+    <summary type="html"><![CDATA[{{ item.note | markdownify | strip_html | normalize_whitespace }}]]></summary>
+  </entry>
+      {%- continue %}
+    {%- endif %}
     {%- assign post = posts[p_i] %}
     {%- assign post_title = post.title | smartify | strip_html | normalize_whitespace | xml_escape %}
     {%- if u_i < 0 %}
