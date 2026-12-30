@@ -23,6 +23,8 @@ updates:                  # optional; one item per later change to the post
 
 Each `updates` item adds an "Updated" date to the post's header, a line in its Updates footer, and its own RSS entry ("Updated: <title>", with the note as the summary). The latest update date also moves the post up the home page and section lists, and its cards show "updated <date>". The archive stays in publish order. `feed.xml` builds the feed; jekyll-feed skips generating one while that file exists.
 
+For an RSS entry that isn't about one post, such as an announcement, add an item to `_data/feed_entries.yml` with `date`, `title`, `link` (a path on the site) and `note`. Give each link at most one item per day: the link and date are how readers tell entries apart.
+
 Extra fields by section:
 
 | section | fields | notes |
