@@ -54,3 +54,5 @@ image: /assets/img/posts/italian-pasta-salad/italian-pasta-salad.jpg
 ### Chill
 
 1. Cover and refrigerate at least 1 hour before serving. It keeps 4–5 days.
+
+Adapted from [Tastes Better From Scratch](https://tastesbetterfromscratch.com/italian-pasta-salad/).
