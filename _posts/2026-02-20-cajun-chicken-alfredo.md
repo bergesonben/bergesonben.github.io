@@ -35,3 +35,5 @@ description: A recipe for farfalle in a creamy Cajun parmesan sauce with chicken
 ## Notes
 
 The 4/6/26 batch used 1 lb of chopped shrimp in place of chicken and turned out great, as did diced orange bell pepper. 2 tsp of Cajun seasoning wasn't enough, so more went in, and the recipe now says 4. The whole 1 lb bag of pasta left too little sauce, but 8 oz seems like too little pasta for it. The sauce portions need more tinkering, maybe double the milk and cream cheese, which would also use up the block.
+
+Adapted from [Tastes Better From Scratch](https://tastesbetterfromscratch.com/cajun-chicken-alfredo-pasta/).
