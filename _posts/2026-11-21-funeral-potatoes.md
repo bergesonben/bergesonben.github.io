@@ -3,7 +3,10 @@ title: Funeral Potatoes
 section: kitchen
 cuisine: American
 description: A recipe for a cheesy potato casserole with frozen hash browns, a homemade sauce and fried onions.
+image: /assets/img/posts/funeral-potatoes/funeral-potatoes.jpg
 ---
+
+![A serving of funeral potatoes topped with crispy fried onions on a white plate](/assets/img/posts/funeral-potatoes/funeral-potatoes.jpg)
 
 ## Ingredients
 
