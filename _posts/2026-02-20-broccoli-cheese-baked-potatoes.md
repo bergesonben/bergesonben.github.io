@@ -3,7 +3,10 @@ title: Broccoli Cheese Baked Potatoes
 section: kitchen
 cuisine: American
 description: A recipe for baked russet potatoes stuffed with broccoli and cheddar cheese sauce, with ham or bacon.
+image: /assets/img/posts/broccoli-cheese-baked-potatoes/broccoli-cheese-baked-potatoes.jpg
 ---
+
+![A split baked potato filled with broccoli and cheese sauce on a black plate](/assets/img/posts/broccoli-cheese-baked-potatoes/broccoli-cheese-baked-potatoes.jpg)
 
 <section class="recipe-version" id="ham" markdown="1">
 

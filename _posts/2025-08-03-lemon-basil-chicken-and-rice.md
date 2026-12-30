@@ -5,7 +5,10 @@ cuisine: American
 time_minutes: 30
 serves: 5
 description: A recipe for seared chicken breasts simmered on top of lemon basil rice in a single skillet.
+image: /assets/img/posts/lemon-basil-chicken-and-rice/lemon-basil-chicken-and-rice.jpg
 ---
+
+![A plate of rice and a browned chicken thigh topped with chopped basil](/assets/img/posts/lemon-basil-chicken-and-rice/lemon-basil-chicken-and-rice.jpg)
 
 ## Ingredients
 
