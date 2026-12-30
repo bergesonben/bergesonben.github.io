@@ -5,7 +5,10 @@ cuisine: American
 time_minutes: 20
 serves: 5
 description: A recipe for rice topped with chicken gravy and whatever toppings everyone likes.
+image: /assets/img/posts/hawaiian-haystacks/hawaiian-haystacks.jpg
 ---
+
+![A bowl of Hawaiian haystacks topped with pineapple, mandarin oranges, red pepper and olives](/assets/img/posts/hawaiian-haystacks/hawaiian-haystacks.jpg)
 
 ## Ingredients
 

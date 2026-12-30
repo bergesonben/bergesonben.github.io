@@ -3,7 +3,10 @@ title: Chili Lime Chicken with Creamy Garlic Penne
 section: kitchen
 cuisine: American
 description: A recipe for chili lime marinated chicken thighs over penne in a creamy garlic and roasted red pepper sauce.
+image: /assets/img/posts/chili-lime-chicken-penne/chili-lime-chicken-penne.jpg
 ---
+
+![A plate of creamy penne with red peppers, topped with sliced seared chicken](/assets/img/posts/chili-lime-chicken-penne/chili-lime-chicken-penne.jpg)
 
 ## Ingredients
 

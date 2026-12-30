@@ -3,7 +3,10 @@ title: Jambalaya
 section: kitchen
 cuisine: [American, Cajun]
 description: A recipe for one-pot jambalaya with andouille sausage, shrimp and long grain rice.
+image: /assets/img/posts/jambalaya/jambalaya.jpg
 ---
+
+![A bowl of jambalaya with sliced sausage and scallions](/assets/img/posts/jambalaya/jambalaya.jpg)
 
 <section class="recipe-version" id="last-cooked" markdown="1">
 
