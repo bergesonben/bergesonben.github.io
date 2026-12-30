@@ -25,7 +25,8 @@ description: A recipe for Greek lemon chicken soup with rice, thickened with egg
 
 ### Mise en place
 
-1. Dice the onion, mince the 10 cloves of garlic, and dice the ¾ cup of celery and the carrot.
+1. Dice the onion, the ¾ cup of celery and the carrot, and put them in one bowl.
+2. Mince the 10 cloves of garlic and put them in a separate bowl.
 
 ### Brown the chicken
 
