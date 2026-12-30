@@ -34,7 +34,13 @@ and -2 for an item of _data/feed_entries.yml, where the index counts those items
       {%- assign keys = keys | push: key %}
     {%- endfor %}
   {%- endfor %}
+  {%- assign item_ids = "" | split: "" %}
   {%- for item in site.data.feed_entries %}
+    {%- comment -%} Fails the build: an item lacks a field, or two share a link and a day (the entry id). {%- endcomment -%}
+    {%- unless item.date and item.title and item.link and item.note %}{% include ERROR-feed-entry-without-date-title-link-or-note %}{% endunless %}
+    {%- capture item_id %}{{ item.link }}#{{ item.date | date: "%Y-%m-%d" }}{% endcapture %}
+    {%- if item_ids contains item_id %}{% include ERROR-two-feed-entries-for-one-link-on-one-day %}{% endif %}
+    {%- assign item_ids = item_ids | push: item_id %}
     {%- capture key %}{{ item.date | date: "%Y%m%d%H%M%S" }}|0|{{ forloop.index0 }}|-2{% endcapture %}
     {%- assign keys = keys | push: key %}
   {%- endfor %}
