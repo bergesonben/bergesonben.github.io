@@ -18,7 +18,7 @@ image: /assets/img/posts/funeral-potatoes/funeral-potatoes.jpg
 
 - 1 cup milk, cold
 - 2 tbsp cornstarch
-- 7 ½ tbsp butter
+- 8 tbsp butter (1 stick)
 - 1 tsp chicken bouillon paste, or ½ cube
 - ¼ tsp onion powder
 - ¼ tsp garlic powder
@@ -37,7 +37,7 @@ image: /assets/img/posts/funeral-potatoes/funeral-potatoes.jpg
 ### Mise en place
 
 1. Whisk the 1 cup milk with the 2 tbsp cornstarch until smooth.
-2. Measure the 7 ½ tbsp butter.
+2. Set out the 8 tbsp stick of butter.
 3. Combine the 1 tsp bouillon, ¼ tsp onion powder, ¼ tsp garlic powder, ⅛ tsp parsley, 1 ½ tsp salt, ⅜ tsp pepper and 1 tsp minced onion.
 4. Grate the 8 oz of cheddar.
 
