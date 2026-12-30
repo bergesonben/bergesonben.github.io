@@ -49,7 +49,7 @@ image: /assets/img/posts/chili-lime-chicken-penne/chili-lime-chicken-penne.jpg
 
 ### Prep
 
-1. Chop the onion and roasted peppers, mince the garlic and parsley, and cube the cream cheese.
+1. Chop the ½ onion and 1 cup of roasted peppers, mince the 2 tsp of garlic and 2 tsp of parsley, and cube the 4 oz of cream cheese.
 2. Boil the 16 oz of penne in salted water as the package says, then drain.
 
 ### Cook the chicken
@@ -68,3 +68,5 @@ image: /assets/img/posts/chili-lime-chicken-penne/chili-lime-chicken-penne.jpg
 
 1. Toss the penne, peppers and parsley in the sauce.
 2. Top with the sliced chicken and, if you like, parmesan.
+
+Adapted from [Tastes Better From Scratch](https://tastesbetterfromscratch.com/chili-lime-chicken-with-creamy-garlic-penne-pasta/).
