@@ -50,3 +50,5 @@ description: A recipe for a creamy soup with hot Italian sausage, bacon, russet 
 The 2/7/26 batch had the chopped potatoes rinsed, which left the soup a little thin, and the pieces were too big. That's why they now soak in the broth and get cut small.
 
 The 12/2/26 batch took 1 hour 15 minutes from start to finish. Next time, mash a few pieces of potato against the side of the pot before the cream goes in, for a heartier body, and measure the kale by weight instead of cups.
+
+Adapted from [Tastes Better From Scratch](https://tastesbetterfromscratch.com/creamy-zuppa-toscana/).
