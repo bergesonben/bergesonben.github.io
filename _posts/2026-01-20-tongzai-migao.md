@@ -3,7 +3,10 @@ title: 筒仔米糕 Taiwanese Sticky Rice Molds
 section: kitchen
 cuisine: Taiwanese
 description: A recipe for Taiwanese sticky rice with pork, shiitake and dried shrimp, steamed in molds and served with a sweet chili sauce.
+image: /assets/img/posts/tongzai-migao/tongzai-migao.jpg
 ---
+
+![A serving of sticky rice with sauce and cilantro on a blue and white plate](/assets/img/posts/tongzai-migao/tongzai-migao.jpg)
 
 <section class="recipe-version" id="last-cooked" markdown="1">
 
