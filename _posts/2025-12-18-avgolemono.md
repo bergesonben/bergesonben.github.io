@@ -34,11 +34,12 @@ description: A recipe for Greek lemon chicken soup with rice, thickened with egg
 
 ### Build the soup
 
-1. Sauté the vegetables and garlic in the same pot until fragrant.
-2. Add the 1 tbsp Italian seasoning and pour in the broth.
-3. Return the chicken and simmer gently for 45 minutes, or until tender.
-4. Take the chicken out, shred it and put it back.
-5. Add the 1 cup of rice and cook it in the broth until tender.
+1. Sauté the onion, celery and carrot in the same pot for 5–7 minutes, until the onion is soft and translucent.
+2. Add the garlic and 1 tbsp Italian seasoning and cook 30–60 seconds, until fragrant.
+3. Pour in the broth.
+4. Return the chicken and simmer gently for 45 minutes, or until tender.
+5. Take the chicken out, shred it and put it back.
+6. Add the 1 cup of rice and cook it in the broth until tender.
 
 ### Egg and lemon
 
