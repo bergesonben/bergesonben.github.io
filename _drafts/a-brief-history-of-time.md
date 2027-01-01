@@ -6,6 +6,7 @@ description: Notes on A Brief History of Time, Stephen Hawking's book on the ori
 book: A Brief History of Time
 book_author: Stephen Hawking
 rating: ★★★☆☆
+goodreads: https://www.goodreads.com/review/show/3560444420
 image: /assets/img/posts/a-brief-history-of-time/cover.jpg
 image_alt: A Brief History of Time book cover
 ---
