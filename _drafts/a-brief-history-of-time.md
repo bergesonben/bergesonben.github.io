@@ -1,14 +1,15 @@
 ---
 title: A Brief History of Time
 section: reading
-tags: [physics, cosmology, nonfiction]
-description: Notes on A Brief History of Time, Stephen Hawking's book on the origin and nature of the universe.
+tags: [nonfiction, science]
+description: My review of A Brief History of Time, Stephen Hawking's book on the origin and nature of the universe.
 book: A Brief History of Time
 book_author: Stephen Hawking
 rating: ★★★☆☆
 goodreads: https://www.goodreads.com/review/show/3560444420
 image: /assets/img/posts/a-brief-history-of-time/cover.jpg
 image_alt: A Brief History of Time book cover
+easter_egg: https://www.youtube.com/watch?v=zn7-fVtT16k
 ---
 
 ![A Brief History of Time book cover](/assets/img/posts/a-brief-history-of-time/cover.jpg){: .book-cover}
