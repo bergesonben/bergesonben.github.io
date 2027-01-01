@@ -1,13 +1,12 @@
 # The "Now" card on the homepage. Edit freely; bump `updated` when you do.
-updated: 2026-12-17
+updated: 2026-12-31
 groups:
   - label: Tinkering
     items:
       - Shoring up personal network and software security
   - label: Reading
     items:
-      - A Brief History of Time by Stephen Hawking
       - "Political Philosophy: A Beginners' Guide for Students and Politicians by Adam Swift"
   - label: Planning
     items:
-      - Automation so I get a notification on my phone when either my washer or dryer is done.
+      - Self hosted LLM for simpler tasks. 
